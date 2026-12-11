@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café &amp; Padaria Exemplo — Forneria e Café Artesanal em Fortaleza</title>
+  <meta name="description" content="Pães de fermentação longa, cafés especiais e forno a lenha no Bairro Exemplo, Fortaleza - CE. Encomendas e eventos pelo WhatsApp.">
+  <meta property="og:title" content="Café &amp; Padaria Exemplo — Forneria e Café Artesanal">
+  <meta property="og:description" content="Fermentação longa, café especial e um salão pensado para eventos. Encomende pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://exemplo.com.br/">
+  <meta property="og:image" content="https://exemplo.com.br/assets/images/hero-gastronomia.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Café & Padaria Exemplo",
+    "description": "Padaria de fermentação longa, café especial e salão para eventos.",
+    "url": "https://exemplo.com.br/",
+    "telephone": "+5585900000000",
+    "priceRange": "$$",
+    "servesCuisine": "Padaria, Café, Bistrô",
+    "image": "https://exemplo.com.br/assets/images/hero-gastronomia.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Exemplo, 250 - Bairro Exemplo",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "addressCountry": "BR"
+    },
+    "openingHours": [
+      "Mo-Sa 07:00-19:00",
+      "Su 08:00-13:00"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "214"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#conteudo-principal" aria-label="Café e padaria - início">
+        <span class="brand-mark" aria-hidden="true">C&amp;P</span>
+        <span class="brand-copy">
+          <strong>Café &amp; Padaria Exemplo</strong>
+          <small>FORTALEZA • CE</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#processo">Oficina</a>
+        <a href="#eventos">Salão &amp; Eventos</a>
+        <a href="#depoimentos">Visitas</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="badge-exemplo">EXEMPLO</span>
+        <button class="btn btn-solid btn-header" type="button" data-open-modal="Kit Café da Manhã">Encomendar</button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <nav class="drawer-panel" aria-label="Menu móvel">
+      <div class="drawer-head">
+        <span class="overline">Café &amp; Padaria</span>
+        <button type="button" class="drawer-close" aria-label="Fechar menu" data-close-drawer>&times;</button>
+      </div>
+      <a href="#cardapio" data-close-drawer>Cardápio</a>
+      <a href="#processo" data-close-drawer>Oficina de pão</a>
+      <a href="#eventos" data-close-drawer>Salão &amp; Eventos</a>
+      <a href="#pedido" data-close-drawer>Encomendar</a>
+      <a href="#faq" data-close-drawer>Perguntas frequentes</a>
+      <p class="drawer-note">Seg a Sáb, 7h às 19h • Dom, 8h às 13h</p>
+    </nav>
+  </div>
+
+  <main id="conteudo-principal">
+    <section class="hero">
+      <img class="hero-bg" src="assets/images/hero-gastronomia.jpg" alt="Pães artesanais recém-assados sobre a bancada da padaria" fetchpriority="high" width="1376" height="768">
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="overline hero-stagger">Padaria de fermentação longa · Forno a lenha · Café especial</p>
+        <h1 class="hero-title hero-stagger">Pão de verdade, <em>café com calma</em> e uma mesa sempre à sua espera.</h1>
+        <p class="hero-lead hero-stagger">No Bairro Exemplo, Fortaleza. Massas que descansam por horas, grãos torrados na semana e um salão para ficar um pouco mais.</p>
+        <div class="hero-ctas hero-stagger">
+          <a class="btn btn-cream btn-lg" href="#cardapio">Ver o cardápio</a>
+          <button class="btn btn-ghost btn-lg" type="button" data-open-modal="Kit Café da Manhã">Encomendar no WhatsApp</button>
+        </div>
+        <div class="hero-proof hero-stagger">
+          <span class="pill" id="live-status"><span class="dot" aria-hidden="true"></span>Verificando horário...</span>
+          <span class="hero-rating"><span class="stars" aria-hidden="true">★★★★★</span> 4,8 · 214 avaliações</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#processo" aria-label="Rolar para a oficina de pão"><span></span></a>
+    </section>
+
+    <section id="processo" class="process">
+      <div class="container process-grid">
+        <figure class="process-figure">
+          <img src="assets/images/preparo-artesanal.jpg" alt="Padeiro modelando massas na bancada" loading="lazy" width="1200" height="896">
+          <figcaption>Fermentação natural, 18 horas de descanso</figcaption>
+        </figure>
+        <div class="process-copy">
+          <p class="overline">Nossa oficina</p>
+          <h2>Devagar é o único jeito de <em>fazer pão</em>.</h2>
+          <p class="lead">Todos os dias, antes do primeiro café, a fornada já está no forno. Sem atalhos, sem misturas prontas.</p>
+          <ol class="process-steps">
+            <li><span>01</span><div><strong>Fermentação longa</strong><p>Massa natural que descansa de 18 a 24 horas para sabor e digestibilidade.</p></div></li>
+            <li><span>02</span><div><strong>Forno a lenha</strong><p>Casca dourada e miolo aberto, assado em temperatura controlada à mão.</p></div></li>
+            <li><span>03</span><div><strong>Café da semana</strong><p>Grãos torrados em pequenos lotes e moídos na hora de cada pedido.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="cardapio" class="section cardapio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="overline">Cardápio</p>
+            <h2>Da vitrine <em>para a mesa</em></h2>
+          </div>
+          <p class="section-note">Seleção do dia. Preços de demonstração, sujeitos à disponibilidade da fornada.</p>
+        </div>
+
+        <div class="editorial-strip" aria-label="Destaques da casa">
+          <figure class="editorial-card editorial-lead">
+            <img src="assets/images/prato-destaque.jpg" alt="Prato destaque com pão, manteiga e café" loading="lazy" width="1200" height="896">
+            <figcaption><span class="editorial-tag">Destaque do chef</span><strong>Brunch da casa</strong><span class="editorial-price">R$ 32</span></figcaption>
+          </figure>
+          <figure class="editorial-card">
+            <img src="assets/images/preparo-artesanal.jpg" alt="Preparo artesanal das massas" loading="lazy" width="1200" height="896">
+            <figcaption><span class="editorial-tag">Oficina</span><strong>Fornada do dia</strong><span class="editorial-price">a partir de R$ 12</span></figcaption>
+          </figure>
+          <figure class="editorial-card">
+            <img src="assets/images/hero-gastronomia.jpg" alt="Vitrine de pães e cafés" loading="lazy" width="1200" height="896">
+            <figcaption><span class="editorial-tag">Café especial</span><strong>Espresso &amp; filtros</strong><span class="editorial-price">a partir de R$ 8</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filtrar cardápio">
+          <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="padaria">Padaria</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="cafes">Cafés</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="encomendas">Encomendas</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-card" data-category="padaria">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Focaccia de Alecrim</h3><span class="menu-price">R$ 14</span></div>
+              <p>Azeite, flor de sal e alecrim fresco. Assinatura da casa.</p>
+              <button class="link-btn" type="button" data-select-item="Focaccia de Alecrim">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="padaria">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Pão de Fermentação Longa</h3><span class="menu-price">R$ 18</span></div>
+              <p>Massa natural, casca crocante e miolo úmido. Unidade de 500 g.</p>
+              <button class="link-btn" type="button" data-select-item="Pão de Fermentação Longa">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="cafes">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Espresso Duplo</h3><span class="menu-price">R$ 9</span></div>
+              <p>Blend da casa, torra média, extração calibrada a cada manhã.</p>
+              <button class="link-btn" type="button" data-select-item="Espresso Duplo">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="cafes">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Cappuccino de Cocoa</h3><span class="menu-price">R$ 14</span></div>
+              <p>Espresso, leite vaporizado e cocoa amarga sem açúcar adicionado.</p>
+              <button class="link-btn" type="button" data-select-item="Cappuccino de Cocoa">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="padaria">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Croissant de Manteiga</h3><span class="menu-price">R$ 12</span></div>
+              <p>Laminado à mão, 72 horas de maturação e manteiga culturada.</p>
+              <button class="link-btn" type="button" data-select-item="Croissant de Manteiga">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="encomendas">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Kit Café da Manhã</h3><span class="menu-price">R$ 89</span></div>
+              <p>Para quatro pessoas: pães, focaccia, geléias, manteiga e café coado.</p>
+              <button class="link-btn" type="button" data-select-item="Kit Café da Manhã">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="encomendas">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Tábua de Focaccias</h3><span class="menu-price">R$ 120</span></div>
+              <p>Quatro sabores, azeites e pastas. Ideal para reuniões e encontros.</p>
+              <button class="link-btn" type="button" data-select-item="Tábua de Focaccias">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="padaria">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Bolo de Limão-Siciliano</h3><span class="menu-price">R$ 16</span></div>
+              <p>Fatia generosa, calda cítrica e farofa doce crocante.</p>
+              <button class="link-btn" type="button" data-select-item="Bolo de Limão-Siciliano">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <article class="menu-card" data-category="cafes">
+            <div class="menu-card-body">
+              <div class="menu-title-line"><h3>Café Coado V60</h3><span class="menu-price">R$ 15</span></div>
+              <p>Grão único da estação, moído na hora e servido em cerâmica.</p>
+              <button class="link-btn" type="button" data-select-item="Café Coado V60">Pedir este <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="eventos" class="section eventos">
+      <div class="container eventos-grid">
+        <figure class="eventos-figure">
+          <img src="assets/images/ambiente-salao.jpg" alt="Salão iluminado com mesas postas para evento" loading="lazy" width="1200" height="896">
+        </figure>
+        <div class="eventos-copy">
+          <p class="overline">Salão &amp; Eventos</p>
+          <h2>Um salão inteiro <em>para a sua mesa</em></h2>
+          <p class="lead">Aniversários, reuniões de trabalho, brunches de domingo ou um simples café da tarde em grupo. Cuidamos do cardápio, da mesa e do tempo.</p>
+          <ul class="eventos-list">
+            <li><strong>Brunch de domingo</strong><span>até 30 pessoas · menu fixo</span></li>
+            <li><strong>Reuniões e workshops</strong><span>café, pães e focaccias em estação de serviço</span></li>
+            <li><strong>Aniversários e celebrações</strong><span>bolos sob encomenda e decoração de mesa</span></li>
+          </ul>
+          <div class="eventos-ctas">
+            <button class="btn btn-terra btn-lg" type="button" data-open-modal="Evento no salão">Consultar data pelo WhatsApp</button>
+            <a class="link-btn" href="https://exemplo.com.br/agendar" target="_blank" rel="noopener noreferrer">Reservar mesa online</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="section depoimentos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="overline">Quem voltou</p>
+            <h2>Mesas que <em>volta e meia</em> se repetem</h2>
+          </div>
+        </div>
+        <div class="quote-grid">
+          <blockquote class="quote-card">
+            <p>"O pão de fermentação longa é, sem exagero, o melhor da cidade. Chego cedo justamente para não perder a fornada."</p>
+            <footer><strong>Mariana R.</strong><span>visita toda semana</span></footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>"Fizemos o brunch de aniversário da minha mãe no salão. A equipe cuidou de tudo e a casa estava linda."</p>
+            <footer><strong>Paulo H.</strong><span>evento privado</span></footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>"Café coado impecável e um silêncio bom de manhã. Virou meu escritório de terça a quinta."</p>
+            <footer><strong>Camila F.</strong><span>cliente desde 2023</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="pedido" class="section pedido">
+      <div class="container">
+        <div class="builder">
+          <div class="builder-form">
+            <p class="overline">Monte seu pedido</p>
+            <h2>Sua encomenda, <em>pronta em minutos</em></h2>
+            <p class="lead">Escolha, informe o nome e envie. Respondemos dentro do horário de funcionamento.</p>
+
+            <div class="field-group">
+              <label for="client-name">Seu nome</label>
+              <input id="client-name" type="text" placeholder="Como devemos te chamar?" autocomplete="name">
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">1. Item</span>
+              <div class="chips-row" data-chip-group="item">
+                <button type="button" class="chip is-selected" data-value="Kit Café da Manhã">Kit Café da Manhã</button>
+                <button type="button" class="chip" data-value="Focaccia de Alecrim">Focaccia</button>
+                <button type="button" class="chip" data-value="Pão de Fermentação Longa">Pão longa fermentação</button>
+                <button type="button" class="chip" data-value="Tábua de Focaccias">Tábua de focaccias</button>
+                <button type="button" class="chip" data-value="Evento no salão">Evento no salão</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. Retirada ou entrega</span>
+              <div class="chips-row" data-chip-group="entrega">
+                <button type="button" class="chip is-selected" data-value="Retirar no balcão">Retirar no balcão</button>
+                <button type="button" class="chip" data-value="Entrega em domicílio">Entrega em domicílio</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="order-note">Observações (opcional)</label>
+              <input id="order-note" type="text" placeholder="Data, horário, restrições alimentares...">
+            </div>
+          </div>
+
+          <div class="builder-preview">
+            <span class="overline">Prévia da mensagem</span>
+            <p id="wa-preview" class="wa-bubble"></p>
+            <a id="wa-direct-link" class="btn btn-terra btn-lg btn-full" href="https://wa.me/5585900000000" target="_blank" rel="noopener noreferrer">Enviar pedido no WhatsApp</a>
+            <small>Encomendas com 24h de antecedência · (85) 90000-0000</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq-section">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <div>
+            <p class="overline">Dúvidas frequentes</p>
+            <h2>Antes de <em>vir</em></h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>Preciso reservar mesa?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" hidden><p>Nos dias de semana, não. Aos domingos e feriados recomendamos reservar pelo WhatsApp, principalmente para grupos acima de seis pessoas.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Vocês têm opções sem glúten ou veganas?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden><p>Sim. Todos os dias há ao menos um pão sem glúten e duas opções veganas na vitrine. Bolos sob encomenda também podem ser adaptados.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>Com quanto tempo de antecedência devo encomendar?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden><p>Kits e tábuas, com 24 horas. Bolos personalizados e eventos no salão, com no mínimo 5 dias.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>Vocês entregam?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" hidden><p>Entregamos em bairros vizinhos dentro de um raio de 5 km, de terça a domingo, no horário de funcionamento.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand">Café &amp; Padaria Exemplo</strong>
+        <p>Av. Exemplo, 250 — Bairro Exemplo, Fortaleza - CE</p>
+        <p>WhatsApp: <a href="https://wa.me/5585900000000" target="_blank" rel="noopener noreferrer">(85) 90000-0000</a></p>
+      </div>
+      <div>
+        <span class="footer-heading">Horários</span>
+        <p>Seg a Sáb: 7h às 19h</p>
+        <p>Dom: 8h às 13h</p>
+      </div>
+      <div>
+        <span class="footer-heading">Navegação</span>
+        <ul class="footer-links">
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#eventos">Salão &amp; Eventos</a></li>
+          <li><a href="#pedido">Encomendas</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="footer-status" id="footer-status"><span class="dot" aria-hidden="true"></span>Verificando horário...</span>
+      <small>Prévia demonstrativa — identidade visual, fotos, textos, valores e contatos serão personalizados para a sua empresa.</small>
+    </div>
+  </footer>
+
+  <div id="quick-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-title">Encomenda rápida</h2>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Fechar janela" data-close-modal>&times;</button>
+      </div>
+      <form id="modal-form" class="modal-body">
+        <label for="modal-name">Seu nome</label>
+        <input id="modal-name" type="text" placeholder="Seu nome" autocomplete="name">
+
+        <label for="modal-item">Item</label>
+        <select id="modal-item">
+          <option value="Kit Café da Manhã">Kit Café da Manhã</option>
+          <option value="Focaccia de Alecrim">Focaccia de Alecrim</option>
+          <option value="Pão de Fermentação Longa">Pão de Fermentação Longa</option>
+          <option value="Tábua de Focaccias">Tábua de Focaccias</option>
+          <option value="Bolo de Limão-Siciliano">Bolo de Limão-Siciliano</option>
+          <option value="Evento no salão">Evento no salão</option>
+        </select>
+
+        <label for="modal-date">Data e horário desejados</label>
+        <input id="modal-date" type="text" placeholder="Ex.: sábado, 9h">
+
+        <button class="btn btn-terra btn-full" type="submit">Abrir WhatsApp com os dados preenchidos</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

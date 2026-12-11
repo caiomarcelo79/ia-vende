@@ -1,0 +1,16 @@
+{
+  "name": "Boutique Pet Exemplo — Clínica, Banho & Tosa e Daycare",
+  "short_name": "Boutique Pet",
+  "description": "Molde v2 de demonstração (EXEMPLO) para boutique pet em Fortaleza - CE.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffbf6",
+  "theme_color": "#fffbf6",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

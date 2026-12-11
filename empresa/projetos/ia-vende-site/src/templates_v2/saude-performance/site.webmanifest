@@ -1,0 +1,16 @@
+{
+  "name": "Clínica & Estética Exemplo — Saúde & Performance",
+  "short_name": "Clínica Exemplo",
+  "description": "Molde v2 de demonstração (EXEMPLO) para clínicas, saúde, pilates e performance em Fortaleza - CE.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f6f1",
+  "theme_color": "#161513",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

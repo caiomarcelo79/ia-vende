@@ -1,0 +1,16 @@
+{
+  "name": "Café & Padaria Exemplo — Gastronomia & Café",
+  "short_name": "Café Exemplo",
+  "description": "Molde v2 de demonstração (EXEMPLO) para cafeterias, padarias artesanais e bistrôs em Fortaleza - CE.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbf8f4",
+  "theme_color": "#c96a3a",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espaço Sampastel — Pastel, burger e massa na Varjota, Fortaleza</title>
+  <meta name="description" content="Polo gastronômico da Varjota: pastéis bem recheados e caldo de cana no Sampastel, hambúrgueres artesanais no Mooh Burger e massas na UnaPasta. Rua Frei Mansueto, 1565, Lojas 01 e 02 — Fortaleza - CE.">
+  <meta property="og:title" content="Espaço Sampastel — Três cozinhas, um só endereço na Varjota">
+  <meta property="og:description" content="Sampastel, Mooh Burger e UnaPasta no mesmo ambiente. Pastel, caldo de cana, burger artesanal e massa em família. Peça ou reserve pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Espaço Sampastel">
+  <meta name="theme-color" content="#0D6E48">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" as="image" href="assets/images/hero-sampastel.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Espaço Sampastel",
+    "description": "Polo gastronômico familiar na Varjota com Sampastel (pastelaria e caldo de cana), Mooh Burger (hamburgueria) e UnaPasta (massas).",
+    "telephone": "+5585981440288",
+    "servesCuisine": ["Pastel", "Caldo de cana", "Hambúrguer artesanal", "Massas"],
+    "hasMenu": "https://app.cardapioweb.com/sampastel_1",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Frei Mansueto, 1565, Lojas 01 e 02",
+      "addressNeighborhood": "Varjota",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"],
+        "opens": "16:30",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday", "Saturday", "Sunday"],
+        "opens": "16:00",
+        "closes": "23:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/_sampastel/",
+      "https://linktr.ee/sampastel"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#conteudo-principal" aria-label="Espaço Sampastel — início">
+        <span class="brand-mark" aria-hidden="true"><span>Sampa.</span></span>
+        <span class="brand-copy">
+          <strong>Espaço Sampastel</strong>
+          <small>VARJOTA • FORTALEZA</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#cozinhas">As cozinhas</a>
+        <a href="#combos">Combos</a>
+        <a href="#ambiente">O espaço</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm btn-header" href="#pedido">Fazer pedido</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <nav class="drawer-panel" aria-label="Menu móvel">
+      <div class="drawer-head">
+        <span class="overline">Espaço Sampastel</span>
+        <button type="button" class="drawer-close" aria-label="Fechar menu" data-close-drawer>&times;</button>
+      </div>
+      <a href="#cardapio" data-close-drawer>Cardápio</a>
+      <a href="#cozinhas" data-close-drawer>As três cozinhas</a>
+      <a href="#combos" data-close-drawer>Combos da casa</a>
+      <a href="#ambiente" data-close-drawer>O espaço</a>
+      <a href="#pedido" data-close-drawer>Pedir ou reservar</a>
+      <a href="#faq" data-close-drawer>Dúvidas frequentes</a>
+      <p class="drawer-note">Ter a Qui, 16h30 às 22h · Sex a Dom, 16h às 23h<br>Segunda-feira fechado</p>
+    </nav>
+  </div>
+
+  <main id="conteudo-principal">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-slogan hero-stagger">O tradicional pastel de SP · Varjota</p>
+          <h1 class="hero-title hero-stagger">Pastel, burger e massa <em>na mesma mesa</em>.</h1>
+          <p class="hero-lead hero-stagger">Três cozinhas, um só endereço na Varjota. Pastel bem recheado em 20 cm e 30 cm, caldo de cana gelado, hambúrguer artesanal e massa para dividir — cada um pede o seu, todo mundo fica junto.</p>
+          <div class="hero-ctas hero-stagger">
+            <a class="btn btn--primary btn--lg" href="https://app.cardapioweb.com/sampastel_1" target="_blank" rel="noopener noreferrer">Ver o cardápio</a>
+            <a class="btn btn--secondary btn--lg" href="https://wa.me/5585981440288?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Espa%C3%A7o%20Sampastel%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer">Pedir no WhatsApp</a>
+          </div>
+          <div class="hero-info hero-stagger">
+            <div class="hero-info-item">
+              <span class="hero-info-label">Endereço</span>
+              <p class="hero-info-value">Rua Frei Mansueto, 1565 · Lojas 01 e 02 · Varjota, Fortaleza-CE</p>
+            </div>
+            <div class="hero-info-item">
+              <span class="hero-info-label">Horário</span>
+              <p class="hero-info-value">Ter–Qui 16h30–22h · Sex–Dom 16h–23h · Seg fechado</p>
+            </div>
+            <span class="pill" id="live-status"><span class="dot" aria-hidden="true"></span>Verificando horário...</span>
+          </div>
+        </div>
+
+        <figure class="hero-media hero-stagger">
+          <img src="assets/images/hero-sampastel.jpg" alt="Pastéis dourados e crocantes acompanhados de caldo de cana gelado e hambúrguer artesanal ao fundo" fetchpriority="high" width="1376" height="768">
+          <span class="hero-media-badge">3 cozinhas · 1 endereço</span>
+          <figcaption class="hero-media-tag">Pastel, caldo de cana e burger na mesma mesa</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Pastel bem recheado</span><span aria-hidden="true">•</span>
+        <span>Caldo de cana gelado</span><span aria-hidden="true">•</span>
+        <span>Burger artesanal</span><span aria-hidden="true">•</span>
+        <span>Massa fresca</span><span aria-hidden="true">•</span>
+        <span>Varjota, Fortaleza</span><span aria-hidden="true">•</span>
+        <span>Pastel bem recheado</span><span aria-hidden="true">•</span>
+        <span>Caldo de cana gelado</span><span aria-hidden="true">•</span>
+        <span>Burger artesanal</span><span aria-hidden="true">•</span>
+        <span>Massa fresca</span><span aria-hidden="true">•</span>
+        <span>Varjota, Fortaleza</span><span aria-hidden="true">•</span>
+      </div>
+    </div>
+
+    <section id="cozinhas" class="section cozinhas">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="overline">Um endereço, três cozinhas</p>
+            <h2>Escolha o seu <em>e sente-se à mesa</em></h2>
+          </div>
+          <p class="section-note">O Espaço Sampastel reúne Sampastel, Mooh Burger e UnaPasta nas Lojas 01 e 02 da Rua Frei Mansueto, na Varjota.</p>
+        </div>
+
+        <div class="kitchen-grid">
+          <article class="kitchen-card kitchen-card--sampastel">
+            <div class="kitchen-top">
+              <span class="kitchen-number" aria-hidden="true">01</span>
+              <span class="kitchen-icon-wrap" aria-hidden="true">
+                <svg class="kitchen-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 38a23 23 0 0 1 46 0Z"/>
+                  <path d="M9 38h46"/>
+                  <path d="M9 38l4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4 4 4 4-4"/>
+                  <path d="M25 20c0-4 3-5 3-9M36 20c0-4 3-5 3-9"/>
+                </svg>
+              </span>
+            </div>
+            <p class="kitchen-tag">Pastelaria &amp; caldo de cana</p>
+            <h3>Sampastel</h3>
+            <p class="kitchen-desc">Mais de 30 sabores de pastéis salgados em 20 cm e 30 cm, doces da casa e caldo de cana gelado. É o coração do espaço — e quase sempre o primeiro pedido da mesa.</p>
+            <a class="link-btn" href="https://app.cardapioweb.com/sampastel_1" target="_blank" rel="noopener noreferrer">Ver os pastéis <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="kitchen-card kitchen-card--mooh">
+            <div class="kitchen-top">
+              <span class="kitchen-number" aria-hidden="true">02</span>
+              <span class="kitchen-icon-wrap" aria-hidden="true">
+                <svg class="kitchen-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 25c0-8 9.5-13 21-13s21 5 21 13"/>
+                  <path d="M9 31h46"/>
+                  <path d="M11 37h42"/>
+                  <path d="M12 43h40c0 6-9 10-20 10s-20-4-20-10Z"/>
+                  <path d="M23 20h.01M32 17h.01M41 20h.01"/>
+                </svg>
+              </span>
+            </div>
+            <p class="kitchen-tag">Burgers artesanais</p>
+            <h3>Mooh Burger</h3>
+            <p class="kitchen-desc">Hambúrgueres artesanais preparados na hora, para quem quer trocar o pastel — ou simplesmente dividir os dois na mesma mesa.</p>
+            <a class="link-btn" href="https://wa.me/5585981440288?text=Ol%C3%A1%21%20Quero%20conhecer%20o%20card%C3%A1pio%20do%20Mooh%20Burger%20no%20Espa%C3%A7o%20Sampastel." target="_blank" rel="noopener noreferrer">Pedir burger <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="kitchen-card kitchen-card--unapasta">
+            <div class="kitchen-top">
+              <span class="kitchen-number" aria-hidden="true">03</span>
+              <span class="kitchen-icon-wrap" aria-hidden="true">
+                <svg class="kitchen-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 30h44l-4 14a9 9 0 0 1-8.6 6.4H22.6A9 9 0 0 1 14 44Z"/>
+                  <path d="M15 52h34"/>
+                  <path d="M20 22c3-7 7 5 10-1s7 5 10-1 5 2 5 2"/>
+                  <path d="M32 10v8"/>
+                </svg>
+              </span>
+            </div>
+            <p class="kitchen-tag">Massas frescas</p>
+            <h3>UnaPasta</h3>
+            <p class="kitchen-desc">Massas para completar a mesa em família, no mesmo salão do pastel e do burger. Peça o cardápio do dia e monte a combinação da sua turma.</p>
+            <a class="link-btn" href="https://wa.me/5585981440288?text=Ol%C3%A1%21%20Quero%20conhecer%20o%20card%C3%A1pio%20da%20UnaPasta%20no%20Espa%C3%A7o%20Sampastel." target="_blank" rel="noopener noreferrer">Pedir massa <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cardapio" class="section cardapio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="overline">Cardápio</p>
+            <h2>O que sai <em>da nossa cozinha</em></h2>
+          </div>
+          <p class="section-note">Sabores e disponibilidade mudam a cada dia. Valores e cardápio completo pelo WhatsApp.</p>
+        </div>
+
+        <div class="highlight-strip" role="group" aria-label="Destaques da casa">
+          <div class="highlight highlight--green">
+            <strong>+30</strong>
+            <span>sabores de pastéis salgados, bem recheados</span>
+          </div>
+          <div class="highlight highlight--accent">
+            <strong>Caldo de cana</strong>
+            <span>moído na hora e servido gelado</span>
+          </div>
+          <div class="highlight">
+            <strong>Casadinho &amp; Sampa Trio</strong>
+            <span>os combos da casa, para pedir sem pensar</span>
+          </div>
+        </div>
+
+        <div class="cardapio-cta">
+          <div>
+            <strong>Cardápio completo</strong>
+            <p>Pastéis de 20 cm e 30 cm, doces, combos, burgers do Mooh e massas da UnaPasta — no cardápio oficial da casa.</p>
+          </div>
+          <a class="btn btn--primary btn--lg" href="https://app.cardapioweb.com/sampastel_1" target="_blank" rel="noopener noreferrer">Ver cardápio completo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="combos" class="section combos">
+      <div class="container combos-grid">
+        <div class="combos-copy">
+          <p class="overline">Combos da casa</p>
+          <h2>Para pedir <em>sem pensar duas vezes</em></h2>
+          <p class="lead">O pastel já vem com caldo de cana? A turma toda vai querer burger e massa também? Os combos do Sampastel resolvem a conta — só falta escolher o tamanho da fome.</p>
+          <div class="combos-ctas">
+            <a class="btn btn--primary btn--lg" href="https://wa.me/5585981440288?text=Ol%C3%A1%21%20Quero%20saber%20a%20composi%C3%A7%C3%A3o%20e%20o%20valor%20dos%20combos%20do%20Sampastel." target="_blank" rel="noopener noreferrer">Consultar combos no WhatsApp</a>
+            <a class="link-btn link-btn--light" href="https://linktr.ee/sampastel" target="_blank" rel="noopener noreferrer">Ver links e cardápio</a>
+          </div>
+        </div>
+
+        <div class="combo-cards">
+          <article class="combo-card combo-card--green">
+            <span class="combo-kicker">Combo</span>
+            <h3>Casadinho</h3>
+            <p>O par que todo mundo conhece: pastel e caldo de cana. Composição e valor no cardápio do dia.</p>
+            <button class="link-btn link-btn--light" type="button" data-select-item="Combo Casadinho" data-chip="Combo Casadinho">Pedir o Casadinho <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="combo-card combo-card--accent">
+            <span class="combo-kicker">Combo</span>
+            <h3>Sampa Trio</h3>
+            <p>Para dividir com a galera. Composição e valor no cardápio do dia.</p>
+            <button class="link-btn" type="button" data-select-item="Combo Sampa Trio" data-chip="Combo Sampa Trio">Pedir o Sampa Trio <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ambiente" class="section ambiente">
+      <div class="container ambiente-grid">
+        <figure class="ambiente-figure">
+          <img src="assets/images/ambiente-sampastel.jpg" alt="Salão familiar do Espaço Sampastel com mesas de madeira, plantas tropicais e iluminação quente" loading="lazy" width="1200" height="896">
+          <figcaption>Lojas 01 e 02 · Rua Frei Mansueto, 1565</figcaption>
+        </figure>
+        <div class="ambiente-copy">
+          <p class="overline">O espaço</p>
+          <h2>Duas lojas, <em>uma mesa só</em></h2>
+          <p class="lead">O Espaço Sampastel nasceu para juntar o que a Varjota já gostava: pastel de feira, caldo de cana, burger artesanal e massa. Tudo no mesmo ambiente, sem precisar escolher um lugar diferente para cada vontade.</p>
+          <ul class="ambiente-list">
+            <li><strong>No mesmo salão</strong><span>Sampastel, Mooh Burger e UnaPasta</span></li>
+            <li><strong>Na Varjota</strong><span>Rua Frei Mansueto, 1565 — Lojas 01 e 02</span></li>
+            <li><strong>De terça a domingo</strong><span>Jantar em família, do fim da tarde até a noite</span></li>
+          </ul>
+          <p class="ambiente-note">Segunda-feira o espaço fecha. Nos outros dias, a cozinha atende até 22h (terça a quinta) e até 23h (sexta a domingo).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pedido" class="section pedido">
+      <div class="container">
+        <div class="builder">
+          <div class="builder-form">
+            <p class="overline">Pedido &amp; reserva</p>
+            <h2>Monte a mensagem, <em>a gente confirma</em></h2>
+            <p class="lead">Escolha o que quer, informe seu nome e envie pelo WhatsApp. A equipe confirma sabores, valores e disponibilidade dentro do horário de funcionamento.</p>
+
+            <div class="field-group">
+              <label for="client-name">Seu nome</label>
+              <input id="client-name" type="text" placeholder="Como devemos te chamar?" autocomplete="name">
+            </div>
+
+            <div class="field-group">
+              <span class="field-label" id="item-label">1. O que você quer pedir</span>
+              <div class="chips-row" data-chip-group="item" role="group" aria-labelledby="item-label">
+                <button type="button" class="chip is-selected" data-value="Pastel salgado">Pastel salgado</button>
+                <button type="button" class="chip" data-value="Pastel doce">Pastel doce</button>
+                <button type="button" class="chip" data-value="Caldo de cana">Caldo de cana</button>
+                <button type="button" class="chip" data-value="Combo Casadinho">Combo Casadinho</button>
+                <button type="button" class="chip" data-value="Combo Sampa Trio">Combo Sampa Trio</button>
+                <button type="button" class="chip" data-value="Hambúrguer do Mooh Burger">Burger (Mooh)</button>
+                <button type="button" class="chip" data-value="Massa da UnaPasta">Massa (UnaPasta)</button>
+                <button type="button" class="chip" data-value="Reserva de mesa">Reserva de mesa</button>
+              </div>
+              <p class="selection-note" id="selection-note" aria-live="polite" hidden></p>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label" id="modo-label">2. Como prefere</span>
+              <div class="chips-row" data-chip-group="modo" role="group" aria-labelledby="modo-label">
+                <button type="button" class="chip is-selected" data-value="Comer no local">Comer no local</button>
+                <button type="button" class="chip" data-value="Retirada no local">Retirada</button>
+                <button type="button" class="chip" data-value="Reserva de mesa">Reserva de mesa</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="order-note">Observações (opcional)</label>
+              <input id="order-note" type="text" placeholder="Sabores, quantidade, dia e horário...">
+            </div>
+          </div>
+
+          <div class="builder-preview">
+            <span class="overline">Prévia da mensagem</span>
+            <p id="wa-preview" class="wa-bubble" aria-live="polite"></p>
+            <a id="wa-direct-link" class="btn btn--primary btn--lg btn--full" href="https://wa.me/5585981440288" target="_blank" rel="noopener noreferrer">Enviar no WhatsApp</a>
+            <small>Atendimento pelo WhatsApp (85) 98144-0288 · Segunda-feira fechado</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq-section">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <div>
+            <p class="overline">Dúvidas frequentes</p>
+            <h2>Antes de <em>chegar</em></h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>Onde fica o Espaço Sampastel?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" hidden><p>Na Rua Frei Mansueto, 1565 — Lojas 01 e 02, na Varjota, em Fortaleza - CE.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Qual é o horário de funcionamento?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden><p>Segunda-feira fechado. Terça a quinta, das 16h30 às 22h. Sexta a domingo, das 16h às 23h.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>Preciso reservar mesa?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden><p>As reservas são combinadas direto pelo WhatsApp (85) 98144-0288. Para grupos e fins de semana, vale garantir a mesa com antecedência.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>O que tem no cardápio?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" hidden><p>Mais de 30 sabores de pastéis salgados (camarão, pernil suíno, carne, frango e opções vegetarianas e veganas), pastéis doces, caldo de cana, os combos Casadinho e Sampa Trio, além dos hambúrgueres do Mooh Burger e das massas da UnaPasta. <a href="https://app.cardapioweb.com/sampastel_1" target="_blank" rel="noopener noreferrer">Ver o cardápio completo</a>.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-5">
+              <span>Tem opções vegetarianas ou veganas?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-5" class="faq-panel" hidden><p>Sim. Entre os mais de 30 sabores de pastéis salgados há opções vegetarianas e veganas. Confirme os sabores disponíveis no dia pelo WhatsApp.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-6">
+              <span>Como faço um pedido ou uma reserva?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-6" class="faq-panel" hidden><p>Pelo WhatsApp (85) 98144-0288. Você também encontra o cardápio e os links da casa no Instagram <a href="https://www.instagram.com/_sampastel/" target="_blank" rel="noopener noreferrer">@_sampastel</a> e no <a href="https://linktr.ee/sampastel" target="_blank" rel="noopener noreferrer">Linktree</a>.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="footer-emblem" aria-hidden="true"><span>Sampa.</span></span>
+        <strong class="footer-brand">Espaço Sampastel</strong>
+        <p>Rua Frei Mansueto, 1565 — Lojas 01 e 02<br>Varjota, Fortaleza - CE</p>
+        <p>WhatsApp: <a href="https://wa.me/5585981440288" target="_blank" rel="noopener noreferrer">(85) 98144-0288</a></p>
+      </div>
+      <div>
+        <span class="footer-heading">Horários</span>
+        <p>Segunda: fechado</p>
+        <p>Terça a quinta: 16h30 às 22h</p>
+        <p>Sexta a domingo: 16h às 23h</p>
+      </div>
+      <div>
+        <span class="footer-heading">Acompanhe</span>
+        <ul class="footer-links">
+          <li><a href="https://www.instagram.com/_sampastel/" target="_blank" rel="noopener noreferrer">Instagram @_sampastel</a></li>
+          <li><a href="https://linktr.ee/sampastel" target="_blank" rel="noopener noreferrer">Linktree</a></li>
+          <li><a href="https://app.cardapioweb.com/sampastel_1" target="_blank" rel="noopener noreferrer">Cardápio</a></li>
+          <li><a href="#pedido">Pedir ou reservar</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span class="footer-status" id="footer-status"><span class="dot" aria-hidden="true"></span>Verificando horário...</span>
+      <small>Prévia institucional preparada para avaliação do Espaço Sampastel. Imagens ilustrativas; sabores, valores e disponibilidade são confirmados pelo WhatsApp.</small>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

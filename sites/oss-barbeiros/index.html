@@ -1,0 +1,1058 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oss Barbeiros | Since 2017 · Cocó &amp; Meireles — Fortaleza</title>
+  <meta name="description" content="Oss Barbeiros desde 2017 em Fortaleza (Cocó e Meireles): sua barbearia por assinatura. Cortes na régua, barboterapia, cerveja gelada e nota 4,9 no Google.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#09090B">
+  <meta name="geo.region" content="BR-CE">
+  <meta name="geo.placename" content="Fortaleza">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Oss Barbeiros">
+  <meta property="og:title" content="Oss Barbeiros | Since 2017 · Sua Barbearia por Assinatura">
+  <meta property="og:description" content="Confiança que se constrói em cada corte. Unidades no Cocó e no Meireles em Fortaleza com média 4,9★ no Google.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Oswald:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BarberShop",
+        "name": "Barbearia Oss Barbeiros — Unidade Cocó",
+        "url": "https://www.cashbarber.com.br/ossbarbeiros",
+        "telephone": "+55-85-99708-2831",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Eng. Santana Jr., 1941 - Loja 5",
+          "addressLocality": "Fortaleza",
+          "addressRegion": "CE",
+          "postalCode": "60192-205",
+          "addressCountry": "BR"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "18:00"
+          }
+        ]
+      },
+      {
+        "@type": "BarberShop",
+        "name": "Barbearia Oss Barbeiros — Unidade Meireles",
+        "url": "https://www.cashbarber.com.br/ossbarbeiros",
+        "telephone": "+55-85-3067-4746",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Antônio Justa, 3451 - Edifício Álvaro Garcez",
+          "addressLocality": "Fortaleza",
+          "addressRegion": "CE",
+          "postalCode": "60165-090",
+          "addressCountry": "BR"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "19:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "18:30"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
+
+  <!-- Faixa Superior Técnica -->
+  <div class="topbar">
+    <div class="shell topbar__inner">
+      <span><strong>OSS BARBEIROS</strong> · SINCE 2017 · FORTALEZA</span>
+      <div class="topbar__meta">
+        <span>COCÓ <strong>4,9★ (358)</strong></span>
+        <span>MEIRELES <strong>4,9★ (334)</strong></span>
+        <span>CASHBARBER OFICIAL</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. Navbar Sticky Branca/Preta -->
+  <header class="site-header">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="shell header-inner">
+      <a href="#inicio" class="brand" aria-label="Oss Barbeiros — Voltar ao topo">
+        <img
+          src="assets/images/oss-logo.png"
+          alt="Logo oficial Oss Barbeiros since 2017"
+          width="45"
+          height="45"
+          class="brand__logo"
+        >
+        <span class="brand__text">
+          <span class="brand__name">Oss Barbeiros</span>
+          <span class="brand__since">Since 2017 · Cocó &amp; Meireles</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#clube">Clube Oss</a>
+        <a href="#unidades">Unidades</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn btn--black btn--sm header-cta"
+          data-open-modal
+          data-preset-service="Corte Assinatura Oss"
+        >
+          Agendar Agora ↗
+        </button>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          class="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="square" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" hidden>
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Menu de navegação">
+      <div>
+        <div class="mobile-drawer__top">
+          <span class="brand__text">
+            <span class="brand__name">Oss Barbeiros</span>
+            <span class="brand__since">Since 2017 · Fortaleza</span>
+          </span>
+          <button id="drawer-close" type="button" class="drawer-close" aria-label="Fechar menu">
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
+
+        <nav class="mobile-drawer__links" aria-label="Menu móvel">
+          <a href="#servicos">Serviços <span>01</span></a>
+          <a href="#clube">Clube por Assinatura <span>02</span></a>
+          <a href="#unidades">Unidades Cocó &amp; Meireles <span>03</span></a>
+          <a href="#avaliacoes">Avaliações Google <span>04</span></a>
+          <a href="#agendar">Agendamento Rápido <span>05</span></a>
+          <a href="#duvidas">Dúvidas <span>06</span></a>
+        </nav>
+      </div>
+
+      <div class="mobile-drawer__actions">
+        <button
+          type="button"
+          class="btn btn--black"
+          data-open-modal
+          data-preset-service="Corte Assinatura Oss"
+        >
+          Agendar Agora ↗
+        </button>
+        <a
+          href="https://www.cashbarber.com.br/ossbarbeiros"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--outline"
+        >
+          Abrir CashBarber ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 2. Hero Split Urbano + Mosaico Bento Real -->
+    <section id="inicio" class="hero cement-grid-bg" aria-labelledby="hero-heading">
+      <div class="shell hero__grid">
+        <div>
+          <span class="hero__stamp">Barbearia por Assinatura · Since 2017</span>
+          <h1 id="hero-heading" class="hero__title">
+            Imagem de alto nível. <span class="hero__title-invert">Corte na régua.</span>
+          </h1>
+          <p class="hero__lead">
+            <strong>Confiança que se constrói em cada corte.</strong> Desde 2017 unindo técnica,
+            ambiente leve com cerveja gelada e praticidade de clube nas unidades do
+            <strong>Cocó</strong> e do <strong>Meireles</strong>.
+          </p>
+
+          <div class="hero__ctas">
+            <a
+              href="https://www.cashbarber.com.br/ossbarbeiros"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--black"
+            >
+              Agendar no CashBarber ↗
+            </a>
+            <a href="#unidades" class="btn btn--outline">
+              Unidades &amp; Horários
+            </a>
+          </div>
+
+          <dl class="hero__stats">
+            <div>
+              <dt class="hero-stat__num">4,9★</dt>
+              <dd class="hero-stat__label">Média Google Maps<br>Cocó &amp; Meireles</dd>
+            </div>
+            <div>
+              <dt class="hero-stat__num">692+</dt>
+              <dd class="hero-stat__label">Avaliações reais<br>verificadas</dd>
+            </div>
+            <div>
+              <dt class="hero-stat__num">2017</dt>
+              <dd class="hero-stat__label">Tradição &amp; Clube<br>em Fortaleza</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Mosaico com as 3 fotos reais da Oss Barbeiros -->
+        <div class="bento-mosaic" aria-label="Galeria real da Oss Barbeiros">
+          <figure class="bento-card bento-card--tall">
+            <img
+              src="assets/images/oss-corte-real.jpg"
+              alt="Barbeiro da Oss Barbeiros uniformizado realizando corte degradê preciso no salão"
+              fetchpriority="high"
+            >
+            <figcaption class="bento-card__tag">Equipe Oss · Corte &amp; Fade</figcaption>
+          </figure>
+
+          <div class="bento-col-right">
+            <figure class="bento-card bento-card--compact">
+              <img
+                src="assets/images/oss-salao-real.jpg"
+                alt="Salão real da Oss Barbeiros com parede de cimento queimado, tijolinho, espelhos e cadeiras pretas"
+                fetchpriority="high"
+              >
+              <figcaption class="bento-card__tag">Ambiente Real · Fortaleza</figcaption>
+            </figure>
+
+            <figure class="bento-card bento-card--compact">
+              <img
+                src="assets/images/oss-ferramentas-real.jpg"
+                alt="Bancada real da Oss Barbeiros com máquinas de corte sem fio e tesouras cromadas"
+                loading="lazy"
+                decoding="async"
+              >
+              <figcaption class="bento-card__tag">Ferramentas de Precisão</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="barber-stripe" aria-hidden="true"></div>
+
+    <!-- 3. Painel Tabela de Parede — Serviços -->
+    <section id="servicos" class="section section--white" aria-labelledby="servicos-heading">
+      <div class="shell services-layout">
+        <div class="services-rail">
+          <span class="kicker">Menu da Casa</span>
+          <h2 id="servicos-heading" class="display-heading">
+            Serviços &amp; Cuidados
+          </h2>
+          <p class="services-rail__desc">
+            Filtre por categoria para consultar os cortes, rituais de barba e opções do clube.
+            Escolha qualquer item para reservar no CashBarber ou WhatsApp.
+          </p>
+
+          <div class="rail-tabs" role="tablist" aria-label="Categorias de serviços">
+            <button type="button" role="tab" class="rail-tab" data-service-filter="cortes" aria-selected="true">
+              <span>01 / Cortes</span>
+              <span>→</span>
+            </button>
+            <button type="button" role="tab" class="rail-tab" data-service-filter="barba" aria-selected="false">
+              <span>02 / Barba &amp; Navalha</span>
+              <span>→</span>
+            </button>
+            <button type="button" role="tab" class="rail-tab" data-service-filter="combos" aria-selected="false">
+              <span>03 / Combos &amp; Clube</span>
+              <span>→</span>
+            </button>
+            <button type="button" role="tab" class="rail-tab" data-service-filter="todos" aria-selected="false">
+              <span>04 / Ver Todos (10)</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="services-ledger" class="services-ledger" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 4. Bloco Stark Black — Clube Oss por Assinatura -->
+    <section id="clube" class="section section--dark surface-dark" aria-labelledby="clube-heading">
+      <div class="shell club-split">
+        <div>
+          <span class="kicker">Clube de Membros</span>
+          <h2 id="clube-heading" class="display-heading">
+            Sua Barbearia por Assinatura
+          </h2>
+          <p class="club-lead">
+            <strong>Elegância que o tempo constrói.</strong> Estilo refinado para homens que
+            mantêm o visual no mesmo nível das suas decisões — sem surpresas e com agendamento
+            direto pelo CashBarber oficial.
+          </p>
+
+          <figure class="club-photo">
+            <img
+              src="assets/images/oss-barba-pb.jpg"
+              alt="Fotografia em preto e branco de barbeiro alinhando a barba na navalha"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="club-photo__cap">
+              <span>Padrão Oss · Since 2017</span>
+              <span>Cocó &amp; Meireles</span>
+            </figcaption>
+          </figure>
+
+          <div style="margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <a
+              href="https://www.cashbarber.com.br/ossbarbeiros"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--white"
+            >
+              Consultar Planos no CashBarber ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="club-cards">
+          <article class="vip-card">
+            <div class="vip-card__top">
+              <span class="vip-card__code">OSS-CLUB // 01</span>
+              <span class="vip-card__pill">Plano Individual</span>
+            </div>
+            <h3 class="vip-card__title">Clube Corte</h3>
+            <p class="vip-card__desc">
+              Para manter o degradê limpo ou o corte social sempre alinhado durante o mês inteiro,
+              com agendamento prático pelo aplicativo ou portal.
+            </p>
+            <div class="vip-card__foot">
+              <span>Recorrência mensal no CashBarber</span>
+              <button
+                type="button"
+                class="btn btn--outline-white btn--sm"
+                data-open-modal
+                data-preset-service="Clube Corte (Assinatura)"
+              >
+                Consultar ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="vip-card vip-card--inverted">
+            <div class="vip-card__top">
+              <span class="vip-card__code">OSS-CLUB // 02</span>
+              <span class="vip-card__pill">Mais Procurado</span>
+            </div>
+            <h3 class="vip-card__title">Clube Corte + Barba</h3>
+            <p class="vip-card__desc">
+              O pacote completo de imagem pessoal: cobertura contínua de cabelo e barba com
+              benefícios exclusivos para assinantes no CashBarber.
+            </p>
+            <div class="vip-card__foot">
+              <span>Cabelo + Barba o mês inteiro</span>
+              <button
+                type="button"
+                class="btn btn--black btn--sm"
+                data-open-modal
+                data-preset-service="Clube Oss Corte + Barba"
+              >
+                Quero Esse Plano ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="vip-card">
+            <div class="vip-card__top">
+              <span class="vip-card__code">OSS-CLUB // 03</span>
+              <span class="vip-card__pill">Foco Barba</span>
+            </div>
+            <h3 class="vip-card__title">Clube Barba</h3>
+            <p class="vip-card__desc">
+              Para quem não abre mão de contorno preciso na navalha, menos irritação e cuidado
+              frequente com produtos profissionais.
+            </p>
+            <div class="vip-card__foot">
+              <span>Recorrência mensal no CashBarber</span>
+              <button
+                type="button"
+                class="btn btn--outline-white btn--sm"
+                data-open-modal
+                data-preset-service="Clube Barba (Assinatura)"
+              >
+                Consultar ↗
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Unidades Cocó & Meireles com Status em Tempo Real -->
+    <section id="unidades" class="section section--cement cement-grid-bg" aria-labelledby="unidades-heading">
+      <div class="shell">
+        <div class="units-header">
+          <div>
+            <span class="kicker">Nossas Casas em Fortaleza</span>
+            <h2 id="unidades-heading" class="display-heading">
+              Cocó &amp; Meireles Unificados
+            </h2>
+          </div>
+          <p class="units-header__sub">
+            Duas localizações estratégicas com horário de funcionamento real, rotas no Google Maps
+            e atendimento integrado.
+          </p>
+        </div>
+
+        <div class="units-grid">
+          <!-- Unidade Cocó -->
+          <article class="unit-dossier">
+            <div>
+              <div class="unit-dossier__head">
+                <div class="unit-dossier__meta-row">
+                  <span class="unit-dossier__index">Unidade 01 // Zona Leste</span>
+                  <span class="live-status" data-live-unit="Cocó">
+                    <span class="live-dot" aria-hidden="true"></span>
+                    <span data-live-text>Seg–Sáb a partir 09h</span>
+                  </span>
+                </div>
+                <h3 class="unit-dossier__name">Oss Barbeiros Cocó</h3>
+              </div>
+
+              <div class="unit-score" style="margin-top: 1.15rem;">
+                <strong>4,9★ GOOGLE</strong>
+                <span>358 AVALIAÇÕES VERIFICADAS</span>
+              </div>
+
+              <dl class="unit-specs" style="margin-top: 1.15rem;">
+                <div class="unit-spec">
+                  <dt>Endereço</dt>
+                  <dd>Av. Eng. Santana Jr., 1941 - Loja 5 · Cocó, Fortaleza - CE, 60192-205</dd>
+                </div>
+                <div class="unit-spec">
+                  <dt>Horário de Atendimento</dt>
+                  <dd>Seg a Sex: 09h às 19h · Sábado: 09h às 18h · Domingo: Fechado</dd>
+                </div>
+                <div class="unit-spec">
+                  <dt>WhatsApp &amp; Instagram</dt>
+                  <dd>(85) 99708-2831 · @ossbarbeiros</dd>
+                </div>
+              </dl>
+
+              <div class="unit-tags" style="margin-top: 1rem;">
+                <span class="unit-tag">Ambiente familiar e acolhedor</span>
+                <span class="unit-tag">Corte infantil elogiado</span>
+                <span class="unit-tag">Acolhe comunidade LGBTQ+</span>
+              </div>
+            </div>
+
+            <div class="unit-actions">
+              <button
+                type="button"
+                class="btn btn--black btn--sm"
+                data-open-modal
+                data-preset-unit="Cocó"
+                data-preset-service="Corte Assinatura Oss"
+              >
+                Agendar Cocó ↗
+              </button>
+              <a
+                href="https://wa.me/5585997082831"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline btn--sm"
+              >
+                WhatsApp
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Barbearia+Oss+Barbeiros+Coc%C3%B3+Av+Eng+Santana+Jr+1941+Fortaleza+CE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline btn--sm"
+              >
+                Maps ↗
+              </a>
+            </div>
+          </article>
+
+          <!-- Unidade Meireles -->
+          <article class="unit-dossier">
+            <div>
+              <div class="unit-dossier__head">
+                <div class="unit-dossier__meta-row">
+                  <span class="unit-dossier__index">Unidade 02 // Ed. Álvaro Garcez</span>
+                  <span class="live-status" data-live-unit="Meireles">
+                    <span class="live-dot" aria-hidden="true"></span>
+                    <span data-live-text>Seg–Sáb a partir 09h</span>
+                  </span>
+                </div>
+                <h3 class="unit-dossier__name">Oss Barbeiros Meireles</h3>
+              </div>
+
+              <div class="unit-score" style="margin-top: 1.15rem;">
+                <strong>4,9★ GOOGLE</strong>
+                <span>334 AVALIAÇÕES VERIFICADAS</span>
+              </div>
+
+              <dl class="unit-specs" style="margin-top: 1.15rem;">
+                <div class="unit-spec">
+                  <dt>Endereço</dt>
+                  <dd>Av. Antônio Justa, 3451 - Ed. Álvaro Garcez · Meireles, Fortaleza - CE, 60165-090</dd>
+                </div>
+                <div class="unit-spec">
+                  <dt>Horário Estendido</dt>
+                  <dd>Seg a Sex: 09h às 19h30 · Sábado: 09h às 18h30 · Domingo: Fechado</dd>
+                </div>
+                <div class="unit-spec">
+                  <dt>Telefone &amp; Instagram</dt>
+                  <dd>(85) 3067-4746 · @ossbarbeirosmeireles</dd>
+                </div>
+              </dl>
+
+              <div class="unit-tags" style="margin-top: 1rem;">
+                <span class="unit-tag">Entrada e estacionamento acessíveis</span>
+                <span class="unit-tag">Cerveja gelada e ambiente amplo</span>
+                <span class="unit-tag">Horário até 19h30</span>
+              </div>
+            </div>
+
+            <div class="unit-actions">
+              <button
+                type="button"
+                class="btn btn--black btn--sm"
+                data-open-modal
+                data-preset-unit="Meireles"
+                data-preset-service="Corte Assinatura Oss"
+              >
+                Agendar Meireles ↗
+              </button>
+              <a href="tel:+558530674746" class="btn btn--outline btn--sm">
+                Ligar (85) 3067-4746
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Barbearia+Oss+Barbeiros+Meireles+Av+Antonio+Justa+3451+Fortaleza+CE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline btn--sm"
+              >
+                Maps ↗
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <aside class="cambeba-bar">
+          <p>
+            <strong>Rede em Fortaleza:</strong> além do Cocó e do Meireles, a Oss Barbeiros também
+            atende no <strong>Cambeba</strong> (R. Crisanto Moreira da Rocha, 1600 · 4,9★) — página
+            pronta para integrar todas as casas da rede.
+          </p>
+          <a
+            href="https://www.instagram.com/ossbarbeiros/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline btn--sm"
+          >
+            @ossbarbeiros ↗
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6. Avaliações Reais do Google -->
+    <section id="avaliacoes" class="section section--white" aria-labelledby="avaliacoes-heading">
+      <div class="shell">
+        <div class="reviews-head">
+          <div>
+            <span class="kicker">Reputação Comprovada</span>
+            <h2 id="avaliacoes-heading" class="display-heading">
+              O Que Dizem os Clientes
+            </h2>
+          </div>
+
+          <div class="reviews-scorebox">
+            <span class="reviews-scorebox__num">4,9</span>
+            <div class="reviews-scorebox__meta">
+              <strong>★★★★★ Google Maps</strong><br>
+              692+ avaliações Cocó &amp; Meireles
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-tile">
+            <div class="review-tile__top">
+              <span>★★★★★</span>
+              <span>Unidade Cocó</span>
+            </div>
+            <blockquote>
+              “Ambiente massa e acolhedor, funcionários educados e atenciosos. Não corto o cabelo
+              do meu filho em outro lugar por nada.”
+            </blockquote>
+            <div class="review-tile__author">Avaliação pública no Google Maps · Cocó</div>
+          </article>
+
+          <article class="review-tile">
+            <div class="review-tile__top">
+              <span>★★★★★</span>
+              <span>Unidade Meireles</span>
+            </div>
+            <blockquote>
+              “A barbearia conta com um ambiente amplo e agradável. Os barbeiros são ótimos
+              profissionais, nunca saímos com o corte que não nos agradasse. Indico e sempre volto.”
+            </blockquote>
+            <div class="review-tile__author">Ingrid Galvão · Google Maps Meireles</div>
+          </article>
+
+          <article class="review-tile">
+            <div class="review-tile__top">
+              <span>★★★★★</span>
+              <span>Unidade Meireles</span>
+            </div>
+            <blockquote>
+              “Bom atendimento, preço justo, cerveja gelada, equipe top. Barbeiro Henrique é show,
+              o cara é fera! Nota mil.”
+            </blockquote>
+            <div class="review-tile__author">Mateus Lima &amp; clientes · Google Maps</div>
+          </article>
+
+          <article class="review-tile">
+            <div class="review-tile__top">
+              <span>★★★★★</span>
+              <span>Unidade Cocó</span>
+            </div>
+            <blockquote>
+              “Serviço de primeira linha, profissionais qualificados, só vibe boa! Destaque também
+              para a atenção nos detalhes da barba com Adriano, Oliver e Ângelo.”
+            </blockquote>
+            <div class="review-tile__author">Avaliações recentes no Google Maps · Cocó</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Agendamento Rápido por Chips -->
+    <section id="agendar" class="section section--dark surface-dark" aria-labelledby="agendar-heading">
+      <div class="shell quickbook-wrap">
+        <div>
+          <span class="kicker">Agende em 3 Cliques</span>
+          <h2 id="agendar-heading" class="display-heading">
+            Marque Seu Horário Sem Perder Tempo
+          </h2>
+          <p class="quickbook-note">
+            Escolha a unidade, o serviço e o turno ao lado para ir direto ao portal do CashBarber
+            ou enviar sua solicitação já preenchida no WhatsApp oficial.
+          </p>
+
+          <div class="quickbook-channels">
+            <div class="channel-card">
+              <strong>Portal Online Oficial</strong>
+              <p>CashBarber — agenda de barbeiros, horários livres e Clube Oss</p>
+            </div>
+            <div class="channel-card">
+              <strong>Cocó · Av. Eng. Santana Jr., 1941</strong>
+              <p>WhatsApp (85) 99708-2831 · Seg–Sex 09h–19h · Sáb 09h–18h</p>
+            </div>
+            <div class="channel-card">
+              <strong>Meireles · Av. Antônio Justa, 3451</strong>
+              <p>Telefone (85) 3067-4746 · Seg–Sex 09h–19h30 · Sáb 09h–18h30</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="quickbook-panel">
+          <div>
+            <span class="chip-group__label">1. Unidade</span>
+            <div class="chip-row">
+              <button type="button" class="choice-chip" data-chip-group="unit" data-chip-value="Cocó" aria-pressed="true">
+                Cocó (Santana Jr.)
+              </button>
+              <button type="button" class="choice-chip" data-chip-group="unit" data-chip-value="Meireles" aria-pressed="false">
+                Meireles (Antônio Justa)
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <span class="chip-group__label">2. Serviço ou Plano</span>
+            <div class="chip-row">
+              <button type="button" class="choice-chip" data-chip-group="service" data-chip-value="Corte Assinatura Oss" aria-pressed="true">
+                Corte
+              </button>
+              <button type="button" class="choice-chip" data-chip-group="service" data-chip-value="Barboterapia com Toalha Quente" aria-pressed="false">
+                Barba / Barboterapia
+              </button>
+              <button type="button" class="choice-chip" data-chip-group="service" data-chip-value="Combo Corte + Barboterapia" aria-pressed="false">
+                Corte + Barba
+              </button>
+              <button type="button" class="choice-chip" data-chip-group="service" data-chip-value="Clube Oss Corte + Barba" aria-pressed="false">
+                Clube Mensal
+              </button>
+              <button type="button" class="choice-chip" data-chip-group="service" data-chip-value="Corte Infantil (Pai & Filho)" aria-pressed="false">
+                Infantil
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <span class="chip-group__label">3. Turno Preferido</span>
+            <div class="chip-row">
+              <button type="button" class="choice-chip" data-chip-group="period" data-chip-value="Manhã (09h–12h)" aria-pressed="true">
+                Manhã
+              </button>
+              <button type="button" class="choice-chip" data-chip-group="period" data-chip-value="Tarde (12h–17h)" aria-pressed="false">
+                Tarde
+              </button>
+              <button type="button" class="choice-chip" data-chip-group="period" data-chip-value="Fim de tarde (após 17h)" aria-pressed="false">
+                Fim de tarde
+              </button>
+              <button type="button" class="choice-chip" data-chip-group="period" data-chip-value="Sábado" aria-pressed="false">
+                Sábado
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <label for="qb-name" class="chip-group__label">4. Seu Nome (opcional)</label>
+            <input id="qb-name" class="name-input" type="text" placeholder="Ex.: Felipe" autocomplete="name">
+          </div>
+
+          <div class="message-preview" aria-live="polite">
+            <span id="qb-preview-text"></span>
+          </div>
+
+          <div class="quickbook-actions">
+            <a
+              href="https://www.cashbarber.com.br/ossbarbeiros"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--white"
+            >
+              Agendar Online no CashBarber ↗
+            </a>
+            <a
+              id="qb-wa-btn"
+              href="https://wa.me/5585997082831"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline-white"
+            >
+              Enviar no WhatsApp ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="duvidas" class="section section--cement" aria-labelledby="duvidas-heading">
+      <div class="shell">
+        <div>
+          <span class="kicker">Dúvidas Frequentes</span>
+          <h2 id="duvidas-heading" class="display-heading">
+            Respostas Diretas
+          </h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              data-faq-trigger
+              aria-expanded="false"
+              aria-controls="faq-1"
+            >
+              <span>Como funciona a barbearia por assinatura?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-1" class="faq-panel" hidden>
+              Os planos mensais ficam no portal oficial do CashBarber. Ao entrar com sua conta,
+              você escolhe o plano desejado (Corte, Barba ou Corte + Barba) e agenda seus horários
+              com facilidade.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              data-faq-trigger
+              aria-expanded="false"
+              aria-controls="faq-2"
+            >
+              <span>Qual o horário do Cocó e do Meireles?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-2" class="faq-panel" hidden>
+              Ambas abrem às 09h de segunda a sábado e fecham aos domingos. O Cocó vai até 19h
+              (seg–sex) e 18h (sábado); o Meireles vai até 19h30 (seg–sex) e 18h30 (sábado).
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              data-faq-trigger
+              aria-expanded="false"
+              aria-controls="faq-3"
+            >
+              <span>Atende serviço avulso sem assinatura?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-3" class="faq-panel" hidden>
+              Sim. Você pode fazer cortes ou barba avulsos normalmente pelo CashBarber ou pelo
+              WhatsApp (85) 99708-2831.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              data-faq-trigger
+              aria-expanded="false"
+              aria-controls="faq-4"
+            >
+              <span>O Meireles tem estacionamento e acessibilidade?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-4" class="faq-panel" hidden>
+              Sim. A unidade na Av. Antônio Justa, 3451 (Edifício Álvaro Garcez) conta com entrada
+              e estacionamento com acessibilidade para pessoas em cadeira de rodas.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              data-faq-trigger
+              aria-expanded="false"
+              aria-controls="faq-5"
+            >
+              <span>Vocês atendem corte infantil e pai e filho?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-5" class="faq-panel" hidden>
+              Sim. O atendimento infantil em ambiente familiar e acolhedor é um dos pontos mais
+              elogiados nas avaliações da unidade Cocó.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              data-faq-trigger
+              aria-expanded="false"
+              aria-controls="faq-6"
+            >
+              <span>Onde vejo os valores exatos e horários livres?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-6" class="faq-panel" hidden>
+              Direto pelo portal oficial do CashBarber após entrar com sua conta, ou confirmando
+              pelo WhatsApp oficial da unidade.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="barber-stripe" aria-hidden="true"></div>
+
+  <!-- 8. Rodapé Stark Black -->
+  <footer class="site-footer surface-dark">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <a href="#inicio" class="footer-brand">
+            <img
+              src="assets/images/oss-logo.png"
+              alt="Logo Oss Barbeiros"
+              width="56"
+              height="56"
+              loading="lazy"
+            >
+            <span>
+              <span class="footer-brand__name">Oss Barbeiros</span>
+              <span class="footer-brand__sub">Since 2017 · Fortaleza - CE</span>
+            </span>
+          </a>
+          <p style="margin-top: 1rem; max-width: 24rem; font-size: 0.88rem; color: var(--muted-light);">
+            Confiança que se constrói em cada corte. Unidades Cocó e Meireles com nota 4,9★ no
+            Google Maps e agendamento oficial integrado ao CashBarber.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Navegação</p>
+          <ul class="footer-links">
+            <li><a href="#servicos">Serviços da Casa</a></li>
+            <li><a href="#clube">Clube por Assinatura</a></li>
+            <li><a href="#unidades">Unidades Cocó &amp; Meireles</a></li>
+            <li><a href="#avaliacoes">Avaliações no Google</a></li>
+            <li><a href="#agendar">Agendamento Rápido</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Canais Oficiais</p>
+          <ul class="footer-links">
+            <li>
+              <a href="https://www.cashbarber.com.br/ossbarbeiros" target="_blank" rel="noopener noreferrer">
+                CashBarber Oficial ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/5585997082831" target="_blank" rel="noopener noreferrer">
+                WhatsApp Cocó · (85) 99708-2831 ↗
+              </a>
+            </li>
+            <li>
+              <a href="tel:+558530674746">
+                Telefone Meireles · (85) 3067-4746
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/ossbarbeiros/" target="_blank" rel="noopener noreferrer">
+                Instagram Cocó · @ossbarbeiros ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/ossbarbeirosmeireles/" target="_blank" rel="noopener noreferrer">
+                Instagram Meireles · @ossbarbeirosmeireles ↗
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Oss Barbeiros — Since 2017 · Cocó &amp; Meireles, Fortaleza – CE.</span>
+        <span>Prévia oficial unificada · Identidade visual alinhada à marca Oss Barbeiros.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Compacto de Agendamento -->
+  <div id="booking-modal" class="modal" hidden>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal__head">
+        <div>
+          <span class="kicker">Reserva Rápida</span>
+          <h2 id="modal-title" class="modal__title">Agendar Horário</h2>
+          <p id="modal-selected-service" style="margin-top: 0.3rem; font-family: var(--font-mono); font-size: 0.74rem; color: var(--muted);"></p>
+        </div>
+        <button id="modal-close" type="button" class="drawer-close" aria-label="Fechar janela">
+          <span aria-hidden="true">✕</span>
+        </button>
+      </div>
+
+      <div>
+        <span class="chip-group__label" style="color: var(--muted);">Unidade</span>
+        <div class="chip-row">
+          <button type="button" class="choice-chip" data-chip-group="unit" data-chip-value="Cocó" aria-pressed="true">
+            Cocó
+          </button>
+          <button type="button" class="choice-chip" data-chip-group="unit" data-chip-value="Meireles" aria-pressed="false">
+            Meireles
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <span class="chip-group__label" style="color: var(--muted);">Turno Preferido</span>
+        <div class="chip-row">
+          <button type="button" class="choice-chip" data-chip-group="period" data-chip-value="Manhã (09h–12h)" aria-pressed="true">
+            Manhã
+          </button>
+          <button type="button" class="choice-chip" data-chip-group="period" data-chip-value="Tarde (12h–17h)" aria-pressed="false">
+            Tarde
+          </button>
+          <button type="button" class="choice-chip" data-chip-group="period" data-chip-value="Fim de tarde (após 17h)" aria-pressed="false">
+            Fim de tarde
+          </button>
+          <button type="button" class="choice-chip" data-chip-group="period" data-chip-value="Sábado" aria-pressed="false">
+            Sábado
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <label for="modal-name" class="chip-group__label" style="color: var(--muted);">Seu Nome (opcional)</label>
+        <input id="modal-name" class="name-input" type="text" placeholder="Como prefere ser chamado?">
+      </div>
+
+      <div class="modal__actions">
+        <a
+          id="modal-cashbarber-btn"
+          href="https://www.cashbarber.com.br/ossbarbeiros"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--black"
+        >
+          Agendar Online no CashBarber ↗
+        </a>
+        <a
+          id="modal-wa-btn"
+          href="https://wa.me/5585997082831"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--outline"
+        >
+          Enviar no WhatsApp Preenchido ↗
+        </a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

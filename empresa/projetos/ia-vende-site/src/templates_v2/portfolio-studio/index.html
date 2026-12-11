@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estúdio Exemplo — Arquitetura de Interiores e Direção Visual</title>
+  <meta name="description" content="Estúdio de de arquitetura e direção visual. Lookbook editorial com projetos residenciais, comerciais e cenografia.">
+  <meta property="og:title" content="Estúdio Exemplo — Lookbook Editorial">
+  <meta property="og:description" content="Projetos de arquitetura de interiores e direção visual em um lookbook editorial. Modelo de demonstração.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://exemplo.com.br/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Estúdio Exemplo",
+    "description": "Estúdio de arquitetura de interiores e direção visual em Fortaleza - CE.",
+    "url": "https://exemplo.com.br/",
+    "telephone": "+5585900000000",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Exemplo, 120",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "addressCountry": "BR"
+    },
+    "openingHours": [
+      "Mo-Fr 09:00-18:00"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "150"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="wordmark" href="#conteudo-principal" aria-label="Estúdio - início">
+        <span class="wordmark-name">Estúdio Exemplo</span>
+        <span class="wordmark-meta">Arquitetura · Direção visual</span>
+      </a>
+
+      <nav class="masthead-nav" aria-label="Navegação principal">
+        <a href="#lookbook">Lookbook</a>
+        <a href="#destaque">Destaque</a>
+        <a href="#assinatura">Estúdio</a>
+        <a href="#consulta">Consulta</a>
+      </nav>
+
+      <div class="masthead-actions">
+        <a class="link-quiet" href="#consulta">Iniciar projeto</a>
+        <a class="btn-editorial" href="https://wa.me/5585900000000">WhatsApp</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <nav class="drawer-panel" aria-label="Menu móvel">
+      <div class="drawer-head">
+        <span>Índice</span>
+        <button type="button" class="drawer-close" aria-label="Fechar menu" data-close-drawer>&times;</button>
+      </div>
+      <a href="#lookbook" data-close-drawer>Lookbook</a>
+      <a href="#destaque" data-close-drawer>Projeto em destaque</a>
+      <a href="#assinatura" data-close-drawer>Quem assina</a>
+      <a href="#consulta" data-close-drawer>Consulta de projeto</a>
+      <a class="btn-editorial btn-full" href="https://wa.me/5585900000000">Falar no WhatsApp</a>
+    </nav>
+  </div>
+
+  <main id="conteudo-principal">
+    <section class="cover">
+      <div class="container cover-inner">
+        <div class="cover-topline">
+          <span>Edição 04 — Interiores &amp; Luz</span>
+          <span>Fortaleza · CE</span>
+        </div>
+
+        <figure class="cover-figure">
+          <img src="assets/images/hero-portfolio.jpg" alt="Ambiente residencial de linhas limpas com luz natural, projeto editorial do estúdio" width="1376" height="768" fetchpriority="high">
+          <figcaption class="cover-caption">
+            <span class="badge-exemplo">EXEMPLO</span>
+            <p>Casa Luz Sul — sala de estar, 2026.</p>
+          </figcaption>
+        </figure>
+
+        <div class="cover-copy">
+          <p class="kicker">Lookbook de arquitetura</p>
+          <h1>Espaços que respiram <em>luz</em> e matéria.</h1>
+          <p class="cover-lead">Projetamos interiores com desenho autoral, materiais honestos e uma direção visual que atravessa planta, mobiliário e imagem. Este é um molde de demonstração.</p>
+          <div class="cover-actions">
+            <a class="btn-editorial btn-lg" href="#consulta">Consultar projeto</a>
+            <a class="link-underline" href="#lookbook">Ver lookbook completo &darr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="statement" aria-label="Manifesto do estúdio">
+      <div class="container statement-inner">
+        <span class="statement-index">(01)</span>
+        <p>Menos excesso, mais intenção. Cada ambiente nasce de uma <em>medida</em>, de uma luz e de uma escolha de material que envelhece bem.</p>
+      </div>
+    </div>
+
+    <section id="lookbook" class="section section-lookbook">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Arquivo de projetos</p>
+            <h2>Lookbook</h2>
+          </div>
+          <p class="section-note">Selecione uma categoria e abra o projeto para ver a ficha completa no visualizador.</p>
+        </div>
+
+        <div class="gallery-bar">
+          <div class="filters" role="group" aria-label="Filtrar projetos por categoria">
+            <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button class="filter" type="button" data-filter="interiores" aria-pressed="false">Interiores</button>
+            <button class="filter" type="button" data-filter="curadoria" aria-pressed="false">Curadoria</button>
+            <button class="filter" type="button" data-filter="autoral" aria-pressed="false">Autoral</button>
+          </div>
+          <p class="gallery-count" id="gallery-count" aria-live="polite">6 projetos</p>
+        </div>
+
+        <div class="mosaic" id="mosaic">
+          <button class="mosaic-item mosaic-a" type="button" data-project="0" data-category="interiores">
+            <img src="assets/images/hero-portfolio.jpg" alt="Sala de estar ampla com sofá claro e janela generosa" width="1376" height="768" loading="lazy">
+            <span class="mosaic-meta"><span class="mosaic-cat">Interiores</span><strong>Casa Luz Sul</strong><span class="mosaic-year">2026</span></span>
+            <span class="mosaic-num" aria-hidden="true">01 / 06</span>
+          </button>
+
+          <button class="mosaic-item mosaic-b" type="button" data-project="1" data-category="curadoria">
+            <img src="assets/images/lookbook-cafe.jpg" alt="Café com balcão de pedra e luz indireta" width="1200" height="896" loading="lazy">
+            <span class="mosaic-meta"><span class="mosaic-cat">Curadoria</span><strong>Café Travertino</strong><span class="mosaic-year">2026</span></span>
+            <span class="mosaic-num" aria-hidden="true">02 / 06</span>
+          </button>
+
+          <button class="mosaic-item mosaic-c" type="button" data-project="2" data-category="autoral">
+            <img src="assets/images/lookbook-vitrine.jpg" alt="Vitrine com painéis claros e recorte de luz" width="1200" height="896" loading="lazy">
+            <span class="mosaic-meta"><span class="mosaic-cat">Autoral</span><strong>Galeria Vitrine</strong><span class="mosaic-year">2025</span></span>
+            <span class="mosaic-num" aria-hidden="true">03 / 06</span>
+          </button>
+
+          <button class="mosaic-item mosaic-d" type="button" data-project="3" data-category="interiores">
+            <img src="assets/images/lookbook-varanda.jpg" alt="Varanda integrada com textura mineral e luz suave" width="1200" height="896" loading="lazy">
+            <span class="mosaic-meta"><span class="mosaic-cat">Interiores</span><strong>Varanda Mineral</strong><span class="mosaic-year">2025</span></span>
+            <span class="mosaic-num" aria-hidden="true">04 / 06</span>
+          </button>
+
+          <button class="mosaic-item mosaic-e" type="button" data-project="4" data-category="curadoria">
+            <img src="assets/images/lookbook-atelie.jpg" alt="Ateliê com mesas de trabalho e circulação ampla" width="1200" height="896" loading="lazy">
+            <span class="mosaic-meta"><span class="mosaic-cat">Curadoria</span><strong>Ateliê Carvalho</strong><span class="mosaic-year">2025</span></span>
+            <span class="mosaic-num" aria-hidden="true">05 / 06</span>
+          </button>
+
+          <button class="mosaic-item mosaic-f" type="button" data-project="5" data-category="autoral">
+            <img src="assets/images/lookbook-destaque.jpg" alt="Cenário editorial com fundo terroso e objeto de destaque" width="1200" height="896" loading="lazy">
+            <span class="mosaic-meta"><span class="mosaic-cat">Autoral</span><strong>Ensaio Matéria</strong><span class="mosaic-year">2024</span></span>
+            <span class="mosaic-num" aria-hidden="true">06 / 06</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="destaque" class="section section-feature">
+      <div class="container feature-grid">
+        <figure class="feature-figure">
+          <img src="assets/images/lookbook-destaque.jpg" alt="Projeto em destaque com detalhe de mobiliário, textura e iluminação" width="1200" height="896" loading="lazy">
+          <figcaption>Ficha 06 — Detalhe de ambiente, luz natural difusa.</figcaption>
+        </figure>
+        <div class="feature-copy">
+          <p class="kicker">Projeto em destaque</p>
+          <h2>Casa Luz Sul, um exercício de <em>permanência</em>.</h2>
+          <p>Um sobrado de 180 m² repensado em torno de um pátio central. A paleta parte do reboco mineral, passa pela madeira de demolição e termina no linho cru. Nada é decorativo: tudo cumpre uma função de luz ou circulação.</p>
+          <dl class="feature-specs">
+            <div><dt>Tipologia</dt><dd>Residencial</dd></div>
+            <div><dt>Área</dt><dd>180 m²</dd></div>
+            <div><dt>Ano</dt><dd>2026</dd></div>
+            <div><dt>Escopo</dt><dd>Interiores + direção visual</dd></div>
+          </dl>
+          <a class="link-underline" href="#consulta">Quero um projeto assim &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="assinatura" class="section section-signature">
+      <div class="container signature-grid">
+        <div class="signature-mark" aria-hidden="true">E.</div>
+        <div class="signature-copy">
+          <p class="kicker">Quem assina</p>
+          <blockquote>
+            <p>“Projeto é o que sobra quando a tendência passa. Busco espaços que continuem bonitos dez anos depois da entrega.”</p>
+          </blockquote>
+          <p class="signature-name">Helena Duarte <span>— arquiteta responsável</span></p>
+          <p class="signature-bio">Formação em arquitetura e urbanismo, com especialização em iluminação e direção de arte. Atua em Fortaleza e região metropolitana em projetos residenciais, comerciais e cenográficos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Especialidades</p>
+            <h2>Do conceito à entrega</h2>
+          </div>
+          <p class="section-note">Escopos combinados conforme o tamanho e a fase do projeto.</p>
+        </div>
+        <ol class="services-list">
+          <li>
+            <span class="service-num">01</span>
+            <div><strong>Arquitetura de interiores</strong><p>Planta, marcenaria, materiais e detalhamento executivo.</p></div>
+            <span class="service-tag">Projeto completo</span>
+          </li>
+          <li>
+            <span class="service-num">02</span>
+            <div><strong>Direção visual</strong><p>Paleta, texturas, styling e ensaio fotográfico do espaço.</p></div>
+            <span class="service-tag">Editorial</span>
+          </li>
+          <li>
+            <span class="service-num">03</span>
+            <div><strong>Cenografia e vitrines</strong><p>Composição efêmera para marcas, feiras e lançamentos.</p></div>
+            <span class="service-tag">Sob demanda</span>
+          </li>
+          <li>
+            <span class="service-num">04</span>
+            <div><strong>Consultoria pontual</strong><p>Revisão de layout, luz e materiais em encontro único.</p></div>
+            <span class="service-tag">2 horas</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="consulta" class="section section-consult">
+      <div class="container consult-grid">
+        <div class="consult-copy">
+          <p class="kicker">Consulta de projeto</p>
+          <h2>Conte o espaço e o momento.</h2>
+          <p>Responda em dois campos e a prévia da mensagem é montada para o WhatsApp do estúdio. O retorno acontece em até dois dias úteis.</p>
+          <div class="consult-note">
+            <span>Demonstração</span>
+            <p>Este formulário é uma demonstração. Nenhum dado é enviado para um estúdio real.</p>
+          </div>
+        </div>
+
+        <form class="consult-form" id="consult-form">
+          <div class="field">
+            <label for="project-type">Tipo de projeto</label>
+            <select id="project-type">
+              <option value="Residencial">Residencial</option>
+              <option value="Comercial">Comercial</option>
+              <option value="Cenografia">Cenografia</option>
+              <option value="Consultoria">Consultoria pontual</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="project-brief">O que você imagina?</label>
+            <textarea id="project-brief" rows="4" placeholder="Ex.: apartamento de 90 m², sala e cozinha integradas..."></textarea>
+          </div>
+          <div class="consult-preview">
+            <span class="preview-label">Prévia da mensagem</span>
+            <p class="bubble" id="consult-preview"></p>
+            <a id="consult-link" class="btn-editorial btn-full" href="https://wa.me/5585900000000" target="_blank" rel="noopener noreferrer">Enviar consulta</a>
+            <small>Número fictício 5585900000000 apenas para demonstração.</small>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section-faq">
+      <div class="container faq-wrap">
+        <div class="faq-intro">
+          <p class="kicker">Perguntas</p>
+          <h2>Antes de começar</h2>
+          <p>Dúvidas comuns sobre escopo, prazos e atendimento.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>Como funciona a primeira conversa?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" hidden>
+              <p>É uma conversa de 40 minutos, presencial ou por vídeo, para entender o espaço, o orçamento e o prazo. Saímos com um escopo preliminar e a proposta de honorários.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Qual o prazo médio de um projeto?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden>
+              <p>Consultoria pontual fica pronta em uma semana. Interiores residenciais levam de 6 a 10 semanas, conforme metragem e nível de detalhamento.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>Vocês executam a obra?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden>
+              <p>O estúdio assina o projeto e acompanha a execução com visitas técnicas. A contratação da equipe de obra é feita pelo cliente, com nossa curadoria de fornecedores.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>Atendem fora de Fortaleza?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" hidden>
+              <p>Sim, para projetos digitais e consultorias por vídeo. Obras presenciais são avaliadas caso a caso na região metropolitana.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <span class="footer-mark">Estúdio Exemplo</span>
+        <p>Arquitetura de interiores e direção visual. Fortaleza - CE.</p>
+      </div>
+      <div class="footer-col">
+        <strong>Contato</strong>
+        <ul>
+          <li>Rua Exemplo, 120 — Bairro Exemplo</li>
+          <li>Fortaleza - CE</li>
+          <li>WhatsApp: (85) 90000-0000</li>
+          <li>Seg a Sex: 09h às 18h</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <strong>Navegar</strong>
+        <ul>
+          <li><a href="#lookbook">Lookbook</a></li>
+          <li><a href="#destaque">Destaque</a></li>
+          <li><a href="#assinatura">Estúdio</a></li>
+          <li><a href="#consulta">Consulta</a></li>
+          <li><a href="https://exemplo.com.br/agendar" target="_blank" rel="noopener noreferrer">Agendar conversa</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>Prévia demonstrativa — identidade visual, fotos, textos, valores e contatos serão personalizados para a sua empresa.</small>
+      <span>Edição 04 · 2026</span>
+    </div>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/5585900000000" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Zm0 2a7 7 0 0 1 0 14 7 7 0 0 1-3.6-1l-.5-.3-2.3.6.6-2.2-.3-.5A7 7 0 0 1 12 5Zm-2.6 3.2c-.2 0-.5.1-.7.3-.3.3-.8.8-.8 1.8s.8 2.1 1 2.3c.2.2 1.6 2.5 4 3.4 2 .8 2.4.7 2.8.7.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1-.6-.6-1-1.2-1.1-1.4-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.5l-.6-1.4c-.2-.4-.4-.4-.6-.4h-.1Z"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-describedby="lightbox-desc" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-shell" role="document">
+      <div class="lightbox-head">
+        <span class="lightbox-index" id="lightbox-index">01 / 06</span>
+        <button class="lightbox-close" type="button" aria-label="Fechar visualizador" data-lightbox-close>&times;</button>
+      </div>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="assets/images/hero-portfolio.jpg" alt="" width="1376" height="768">
+        <figcaption>
+          <span class="lightbox-cat" id="lightbox-cat">Residencial</span>
+          <h2 id="lightbox-title">Projeto</h2>
+          <p id="lightbox-desc"></p>
+        </figcaption>
+      </figure>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-nav" id="lightbox-prev" aria-label="Projeto anterior">&larr; Anterior</button>
+        <span class="lightbox-hint">Use as setas do teclado</span>
+        <button type="button" class="lightbox-nav" id="lightbox-next" aria-label="Próximo projeto">Próximo &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Ilustração de navalha e tesoura de barbearia (EXEMPLO)">
+  <rect width="480" height="320" rx="18" fill="#1a1b21"/>
+  <circle cx="240" cy="150" r="88" fill="#23252e" stroke="#c89d54" stroke-width="2.5"/>
+  <path d="M196 106L284 194M284 106L196 194" stroke="#c89d54" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="190" cy="198" r="14" fill="none" stroke="#f5f2eb" stroke-width="4"/>
+  <circle cx="290" cy="198" r="14" fill="none" stroke="#f5f2eb" stroke-width="4"/>
+  <text x="240" y="280" text-anchor="middle" fill="#a8aab5" font-family="system-ui, sans-serif" font-size="15" font-weight="600">CORTE &amp; BARBOTERAPIA • EXEMPLO</text>
+</svg>

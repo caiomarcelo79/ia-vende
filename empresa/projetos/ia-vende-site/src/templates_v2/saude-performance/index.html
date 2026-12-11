@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica &amp; Estética Exemplo — Performance e Recuperação em Fortaleza</title>
+  <meta name="description" content="Avaliação funcional, fisioterapia, estética avançada e acompanhamento de performance no Bairro Exemplo, Fortaleza - CE. Pré-avaliação pelo WhatsApp.">
+  <meta property="og:title" content="Clínica &amp; Estética Exemplo — Performance e Recuperação">
+  <meta property="og:description" content="Corpo avaliado, protocolo individual e acompanhamento de perto. Agende sua pré-avaliação.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://exemplo.com.br/">
+  <meta property="og:image" content="https://exemplo.com.br/assets/images/hero-saude.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Clínica & Estética Exemplo",
+    "description": "Avaliação funcional, fisioterapia, estética avançada e performance.",
+    "url": "https://exemplo.com.br/",
+    "telephone": "+5585900000000",
+    "medicalSpecialty": "Physiotherapy",
+    "priceRange": "$$$",
+    "image": "https://exemplo.com.br/assets/images/hero-saude.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Exemplo, 40 - Bairro Exemplo",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "addressCountry": "BR"
+    },
+    "openingHours": [
+      "Mo-Fr 08:00-19:00",
+      "Sa 08:00-13:00"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "187"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#conteudo-principal" aria-label="Clínica - início">
+        <span class="brand-mark" aria-hidden="true">CE</span>
+        <span class="brand-copy">
+          <strong>Clínica &amp; Estética Exemplo</strong>
+          <small>PERFORMANCE • RECUPERAÇÃO • ESTÉTICA</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#protocolos">Protocolos</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#estrutura">Estrutura</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="badge-exemplo">EXEMPLO</span>
+        <button class="btn btn-rust btn-header" type="button" data-open-modal="Avaliação Funcional 360°">Pré-avaliação</button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <nav class="drawer-panel" aria-label="Menu móvel">
+      <div class="drawer-head">
+        <span class="overline">Menu</span>
+        <button type="button" class="drawer-close" aria-label="Fechar menu" data-close-drawer>&times;</button>
+      </div>
+      <a href="#protocolos" data-close-drawer>Protocolos</a>
+      <a href="#especialidades" data-close-drawer>Especialidades</a>
+      <a href="#estrutura" data-close-drawer>Estrutura</a>
+      <a href="#resultados" data-close-drawer>Resultados</a>
+      <a href="#agendamento" data-close-drawer>Pré-avaliação</a>
+      <a href="#faq" data-close-drawer>Perguntas frequentes</a>
+      <p class="drawer-note"><span class="pill" id="drawer-status"><span class="dot" aria-hidden="true"></span>Verificando horário...</span></p>
+    </nav>
+  </div>
+
+  <main id="conteudo-principal">
+    <section class="hero">
+      <img class="hero-bg" src="assets/images/hero-saude.jpg" alt="Profissional avaliando movimento de paciente na clínica" fetchpriority="high" width="1376" height="768" data-parallax>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="overline hero-stagger">Avaliação funcional · Fisioterapia · Estética avançada</p>
+        <h1 class="hero-title hero-stagger">Seu corpo, <br>avaliado como <span class="hero-accent">protagonista</span>.</h1>
+        <p class="hero-lead hero-stagger">Nada de protocolo de série. Cada acompanhamento começa com uma avaliação completa e segue com um plano que se ajusta a cada semana.</p>
+        <div class="hero-ctas hero-stagger">
+          <button class="btn btn-rust btn-lg" type="button" data-open-modal="Avaliação Funcional 360°">Agendar pré-avaliação</button>
+          <a class="btn btn-ghost btn-lg" href="#protocolos">Conhecer os protocolos</a>
+        </div>
+        <div class="hero-proof hero-stagger">
+          <span class="pill" id="live-status"><span class="dot" aria-hidden="true"></span>Verificando horário...</span>
+          <span class="hero-rating"><strong>4,9</strong> · 187 avaliações · <a href="https://exemplo.com.br/agendar" target="_blank" rel="noopener noreferrer">Agendar pelo site</a></span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#metricas" aria-label="Rolar para os números da clínica"><span></span></a>
+    </section>
+
+    <section id="metricas" class="metrics-band" aria-label="Números da clínica">
+      <div class="container metrics-inner">
+        <div class="metric"><strong><span data-count="12" data-suffix="+">12+</span></strong><span>anos de prática clínica</span></div>
+        <div class="metric"><strong><span data-count="2400" data-suffix="+">2.400+</span></strong><span>avaliações realizadas</span></div>
+        <div class="metric"><strong><span data-count="9" data-suffix="">9</span></strong><span>especialidades integradas</span></div>
+        <div class="metric"><strong><span data-count="98" data-suffix="%">98%</span></strong><span>de satisfação na reavaliação</span></div>
+        <p class="metrics-seal">Responsável Técnico • Registro Exemplo 0000</p>
+      </div>
+    </section>
+
+    <section id="sobre" class="section sobre">
+      <div class="container sobre-grid">
+        <figure class="sobre-figure" data-reveal="image">
+          <img src="assets/images/protocolo-cuidado.jpg" alt="Sessão de cuidado individual com acompanhamento próximo" loading="lazy" width="1200" height="896">
+        </figure>
+        <div class="sobre-copy" data-reveal="up">
+          <p class="overline">Como trabalhamos</p>
+          <h2>Menos aparelho ligado, <em>mais olho clínico</em> em você.</h2>
+          <p class="lead">A avaliação define o caminho, o tratamento acompanha a resposta do corpo e a reavaliação decide o próximo passo. Você entende cada fase do plano.</p>
+          <blockquote class="sobre-quote">"Saí da primeira avaliação entendendo, pela primeira vez, por que a dor voltava sempre que eu corria."<footer>— Camila F.</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="protocolos" class="section protocolos">
+      <div class="container">
+        <div class="section-head" data-reveal="up">
+          <p class="overline">Protocolos</p>
+          <h2>Quatro etapas, <em>um plano só seu</em></h2>
+        </div>
+        <ol class="protocol-list">
+          <li class="protocol-item" data-reveal="up">
+            <span class="protocol-num">01</span>
+            <div class="protocol-body">
+              <h3>Avaliação funcional completa</h3>
+              <p>Histórico, mobilidade, força, padrão de movimento e objetivos. Duração de 60 minutos, com laudo explicado em conjunto.</p>
+            </div>
+            <span class="protocol-tag">60 min</span>
+          </li>
+          <li class="protocol-item" data-reveal="up">
+            <span class="protocol-num">02</span>
+            <div class="protocol-body">
+              <h3>Plano individual</h3>
+              <p>Definição das técnicas, frequência semanal e marcos de reavaliação. Nada de pacote fechado antes de entender a resposta.</p>
+            </div>
+            <span class="protocol-tag">Semanas 1–2</span>
+          </li>
+          <li class="protocol-item" data-reveal="up">
+            <span class="protocol-num">03</span>
+            <div class="protocol-body">
+              <h3>Tratamento e acompanhamento</h3>
+              <p>Sessões de fisioterapia, estética ou leitura de movimento, com registros de evolução a cada atendimento.</p>
+            </div>
+            <span class="protocol-tag">Contínuo</span>
+          </li>
+          <li class="protocol-item" data-reveal="up">
+            <span class="protocol-num">04</span>
+            <div class="protocol-body">
+              <h3>Reavaliação e progressão</h3>
+              <p>A cada quatro semanas, os números da avaliação são comparados e o plano avança, mantém ou muda de rota.</p>
+            </div>
+            <span class="protocol-tag">A cada 30 dias</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="especialidades" class="section especialidades">
+      <div class="container">
+        <div class="section-head" data-reveal="up">
+          <p class="overline">Especialidades</p>
+          <h2>Do gesto esportivo <em>ao bem-estar</em> diário</h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Filtrar especialidades">
+          <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-filter="todos">Todas</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="avaliacao">Avaliação</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="fisio">Fisioterapia</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="estetica">Estética</button>
+        </div>
+
+        <div class="specs-grid" id="specs-grid">
+          <article class="spec-card" data-category="avaliacao" data-reveal="up">
+            <span class="spec-index">01</span>
+            <h3>Avaliação Funcional 360°</h3>
+            <p>Leitura completa de movimento, força e histórico para atletas e para quem quer voltar a treinar.</p>
+            <button class="link-btn" type="button" data-select-spec="Avaliação Funcional 360°">Agendar esta <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="spec-card" data-category="fisio" data-reveal="up">
+            <span class="spec-index">02</span>
+            <h3>Fisioterapia Esportiva</h3>
+            <p>Reabilitação de lesões, retorno ao esporte e prevenção de recorrência com acompanhamento semanal.</p>
+            <button class="link-btn" type="button" data-select-spec="Fisioterapia Esportiva">Agendar esta <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="spec-card" data-category="estetica" data-reveal="up">
+            <span class="spec-index">03</span>
+            <h3>Estética Corporal</h3>
+            <p>Protocolos não invasivos para tonus, circulação e qualidade de pele, com medidas acompanhadas.</p>
+            <button class="link-btn" type="button" data-select-spec="Estética Corporal">Agendar esta <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="spec-card" data-category="fisio" data-reveal="up">
+            <span class="spec-index">04</span>
+            <h3>Liberação Miofascial</h3>
+            <p>Trabalho manual de tensões acumuladas para recuperar amplitude e reduzir desconforto.</p>
+            <button class="link-btn" type="button" data-select-spec="Liberação Miofascial">Agendar esta <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="spec-card" data-category="avaliacao" data-reveal="up">
+            <span class="spec-index">05</span>
+            <h3>Leitura de Corrida</h3>
+            <p>Análise de pisada e cadência em esteira, com orientações de calçado e técnica.</p>
+            <button class="link-btn" type="button" data-select-spec="Leitura de Corrida">Agendar esta <span aria-hidden="true">→</span></button>
+          </article>
+          <article class="spec-card" data-category="estetica" data-reveal="up">
+            <span class="spec-index">06</span>
+            <h3>Drenagem Linfática</h3>
+            <p>Protocolo manual para recuperação pós-treino, pós-procedimento e sensação de leveza.</p>
+            <button class="link-btn" type="button" data-select-spec="Drenagem Linfática">Agendar esta <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="estrutura" class="section estrutura">
+      <div class="container estrutura-grid">
+        <div class="estrutura-copy" data-reveal="up">
+          <p class="overline">Estrutura</p>
+          <h2>Um espaço calmo, <em>feito para focar</em></h2>
+          <p class="lead">Salas individuais, equipamentos de avaliação e um ambiente pensado para que a sessão seja só sua.</p>
+          <ul class="estrutura-list">
+            <li>Salas privativas climatizadas</li>
+            <li>Avaliação de movimento por vídeo</li>
+            <li>Esteira e ciclos para leitura esportiva</li>
+            <li>Protocolos de estética não invasivos</li>
+          </ul>
+        </div>
+        <figure class="estrutura-figure" data-reveal="image">
+          <img src="assets/images/estrutura-espaco.jpg" alt="Espaço da clínica com equipamentos e iluminação natural" loading="lazy" width="1200" height="896" data-parallax>
+        </figure>
+      </div>
+    </section>
+
+    <section id="resultados" class="section resultados">
+      <div class="container">
+        <div class="section-head" data-reveal="up">
+          <p class="overline">Resultados</p>
+          <h2>O que dizem <em>na reavaliação</em></h2>
+        </div>
+        <div class="quote-grid">
+          <blockquote class="quote-card" data-reveal="up">
+            <p>"Voltei a correr após três anos de dor no joelho. O plano mudou duas vezes até funcionar, e foi exatamente por isso que funcionou."</p>
+            <footer><strong>André L.</strong><span>corrida de rua</span></footer>
+          </blockquote>
+          <blockquote class="quote-card" data-reveal="up">
+            <p>"Cada sessão termina com um resumo do que mudou. Nunca mais fiquei sem entender o que estava acontecendo."</p>
+            <footer><strong>Juliana P.</strong><span>fisioterapia esportiva</span></footer>
+          </blockquote>
+          <blockquote class="quote-card" data-reveal="up">
+            <p>"A avaliação de 60 minutos vale por dez consultas rápidas. Saí com um plano claro e prazos."</p>
+            <footer><strong>Marcos V.</strong><span>avaliação funcional</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="agendamento" class="section preavaliacao">
+      <div class="container">
+        <div class="builder" data-reveal="up">
+          <div class="builder-form">
+            <p class="overline">Pré-avaliação</p>
+            <h2>Comece hoje <em>pelo WhatsApp</em></h2>
+            <p class="lead">Escolha a especialidade e o turno. A equipe responde no horário de atendimento e confirma seu horário.</p>
+
+            <div class="field-group">
+              <label for="client-name">Seu nome</label>
+              <input id="client-name" type="text" placeholder="Como devemos te chamar?" autocomplete="name">
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">1. Especialidade</span>
+              <div class="chips-row" data-chip-group="especialidade">
+                <button type="button" class="chip is-selected" data-value="Avaliação Funcional 360°">Avaliação 360°</button>
+                <button type="button" class="chip" data-value="Fisioterapia Esportiva">Fisioterapia esportiva</button>
+                <button type="button" class="chip" data-value="Estética Corporal">Estética corporal</button>
+                <button type="button" class="chip" data-value="Leitura de Corrida">Leitura de corrida</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. Turno de preferência</span>
+              <div class="chips-row" data-chip-group="turno">
+                <button type="button" class="chip is-selected" data-value="Manhã (08h–12h)">Manhã</button>
+                <button type="button" class="chip" data-value="Tarde (12h–17h)">Tarde</button>
+                <button type="button" class="chip" data-value="Noite (17h–19h)">Noite</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="builder-preview">
+            <span class="overline">Prévia da mensagem</span>
+            <p id="wa-preview" class="wa-bubble"></p>
+            <a id="wa-direct-link" class="btn btn-rust btn-lg btn-full" href="https://wa.me/5585900000000" target="_blank" rel="noopener noreferrer">Enviar pelo WhatsApp</a>
+            <small>(85) 90000-0000 • Seg a Sex 8h às 19h, Sáb 8h às 13h</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq-section">
+      <div class="container faq-wrap">
+        <div class="section-head" data-reveal="up">
+          <p class="overline">Perguntas frequentes</p>
+          <h2>Antes de <em>agendar</em></h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>Preciso de encaminhamento médico?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" hidden><p>Não para avaliação e fisioterapia. Em casos específicos, a equipe pode solicitar relatório médico para segurança do atendimento.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Quantas sessões vou precisar?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden><p>Depende da avaliação. Definimos um ciclo de quatro semanas e reavaliamos antes de decidir a continuidade.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>Vocês aceitam convênio?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden><p>Atendimento particular, com recibo para reembolso conforme as regras do seu plano.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>Qual a forma de pagamento?</span><span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" hidden><p>Pix, débito e crédito em até 6 vezes nos ciclos de acompanhamento.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong class="footer-brand">Clínica &amp; Estética Exemplo</strong>
+        <p>Rua Exemplo, 40 — Bairro Exemplo, Fortaleza - CE</p>
+        <p>WhatsApp: <a href="https://wa.me/5585900000000" target="_blank" rel="noopener noreferrer">(85) 90000-0000</a></p>
+      </div>
+      <div>
+        <span class="footer-heading">Horários</span>
+        <p>Seg a Sex: 8h às 19h</p>
+        <p>Sáb: 8h às 13h</p>
+      </div>
+      <div>
+        <span class="footer-heading">Responsável técnico</span>
+        <p>Registro Exemplo 0000</p>
+      </div>
+      <div>
+        <span class="footer-heading">Navegação</span>
+        <ul class="footer-links">
+          <li><a href="#protocolos">Protocolos</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#agendamento">Pré-avaliação</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>Prévia demonstrativa — identidade visual, fotos, textos, valores e contatos serão personalizados para a sua empresa.</small>
+    </div>
+  </footer>
+
+  <div id="quick-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-title">Pré-avaliação</h2>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Fechar janela" data-close-modal>&times;</button>
+      </div>
+      <form id="modal-form" class="modal-body">
+        <label for="modal-name">Seu nome</label>
+        <input id="modal-name" type="text" placeholder="Seu nome" autocomplete="name">
+
+        <label for="modal-spec">Especialidade</label>
+        <select id="modal-spec">
+          <option value="Avaliação Funcional 360°">Avaliação Funcional 360°</option>
+          <option value="Fisioterapia Esportiva">Fisioterapia Esportiva</option>
+          <option value="Estética Corporal">Estética Corporal</option>
+          <option value="Liberação Miofascial">Liberação Miofascial</option>
+          <option value="Leitura de Corrida">Leitura de Corrida</option>
+          <option value="Drenagem Linfática">Drenagem Linfática</option>
+        </select>
+
+        <label for="modal-turno">Turno preferido</label>
+        <select id="modal-turno">
+          <option value="Manhã (08h–12h)">Manhã (08h–12h)</option>
+          <option value="Tarde (12h–17h)">Tarde (12h–17h)</option>
+          <option value="Noite (17h–19h)">Noite (17h–19h)</option>
+        </select>
+
+        <button class="btn btn-rust btn-full" type="submit">Abrir WhatsApp com os dados preenchidos</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

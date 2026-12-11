@@ -1,0 +1,16 @@
+{
+  "name": "Espaço Sampastel — Varjota, Fortaleza",
+  "short_name": "Sampa.",
+  "description": "Pastelaria, caldo de cana, hamburgueria artesanal e massas no mesmo endereço, na Varjota.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbfaf9",
+  "theme_color": "#0D6E48",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Oss Barbeiros — Cocó & Meireles",
+  "short_name": "Oss Barbeiros",
+  "description": "Barbearia por assinatura desde 2017 em Fortaleza (Cocó e Meireles). Cortes na régua, barboterapia e Clube Oss.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F3F0",
+  "theme_color": "#09090B",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

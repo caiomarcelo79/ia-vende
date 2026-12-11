@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café &amp; Padaria Exemplo — Pequeno Comércio em Fortaleza (EXEMPLO)</title>
+  <meta name="description" content="Página modelo (EXEMPLO) para pequeno comércio local em Fortaleza - CE. Cardápio organizado, encomendas e pedidos diretos no WhatsApp.">
+  <meta property="og:title" content="Café &amp; Padaria Exemplo — Pequeno Comércio (EXEMPLO)">
+  <meta property="og:description" content="Fornadas frescas, cafés especiais e encomendas rápidas pelo WhatsApp. Modelo de demonstração.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://exemplo.com.br/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Café & Padaria Exemplo",
+    "description": "Pequeno comércio local modelo (EXEMPLO) em Fortaleza - CE.",
+    "url": "https://exemplo.com.br/",
+    "telephone": "+5585900000000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Exemplo, 250",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "addressCountry": "BR"
+    },
+    "openingHours": [
+      "Mo-Sa 07:00-19:00",
+      "Su 08:00-13:00"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "215"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span class="badge-exemplo">EXEMPLO</span>
+        <span>Bairro Exemplo, Fortaleza - CE</span>
+        <span class="status-pill" id="live-status" aria-live="polite">Verificando horário...</span>
+      </div>
+      <a class="topbar-link" href="#pedido">Fazer pedido no WhatsApp &rarr;</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#conteudo-principal" aria-label="Café & Padaria Exemplo - Início">
+        <span class="brand-mark" aria-hidden="true">CE</span>
+        <span class="brand-text">
+          <strong>Café &amp; Padaria Exemplo</strong>
+          <small>Bairro Exemplo • Fortaleza</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#catalogo">Cardápio</a>
+        <a href="#diferenciais">Destaques</a>
+        <a href="#loja">Loja &amp; Horários</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary" type="button" data-open-modal="Kit Café da Manhã (EXEMPLO)">Encomendar</button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <nav class="drawer-panel" aria-label="Menu móvel">
+      <div class="drawer-head">
+        <strong>Café &amp; Padaria Exemplo</strong>
+        <button type="button" class="drawer-close" aria-label="Fechar menu" data-close-drawer>&times;</button>
+      </div>
+      <a href="#catalogo" data-close-drawer>Cardápio &amp; Catálogo</a>
+      <a href="#diferenciais" data-close-drawer>Destaques da Casa</a>
+      <a href="#loja" data-close-drawer>Loja &amp; Horários</a>
+      <a href="#avaliacoes" data-close-drawer>Avaliações</a>
+      <a href="#pedido" data-close-drawer>Montar Pedido WhatsApp</a>
+      <a href="#faq" data-close-drawer>Dúvidas Frequentes</a>
+      <button class="btn btn-primary btn-full" type="button" data-open-modal="Kit Café da Manhã (EXEMPLO)" data-close-drawer>Fazer Encomenda</button>
+    </nav>
+  </div>
+
+  <main id="conteudo-principal">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="social-proof-pill">
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span><strong>4,8</strong> no Google • 215 avaliações (EXEMPLO)</span>
+          </div>
+          <h1>Fornadas frescas, cafés especiais e encomendas rápidas no <span>Bairro Exemplo</span>.</h1>
+          <p class="hero-lead">Peça para retirar no balcão sem fila ou receba em casa. Monte seu pedido em segundos e envie pronto para o nosso WhatsApp.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary btn-lg" type="button" data-open-modal="Kit Café da Manhã (EXEMPLO)">Pedir pelo WhatsApp</button>
+            <a class="btn btn-outline btn-lg" href="#catalogo">Explorar Cardápio</a>
+          </div>
+          <ul class="hero-metrics">
+            <li><strong>07h às 19h</strong><span>Seg a Sáb (EXEMPLO)</span></li>
+            <li><strong>Retirada 15 min</strong><span>Balcão expresso</span></li>
+            <li><strong>Encomendas</strong><span>Kits e eventos</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-card">
+            <img src="assets/images/hero-comercio.svg" alt="Ilustração da vitrine de produtos do Café & Padaria Exemplo" width="640" height="480">
+            <div class="visual-caption">
+              <strong>Produção artesanal diária</strong>
+              <span>Retirada no balcão ou entrega no bairro (EXEMPLO)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Catálogo / Cardápio (EXEMPLO)</span>
+          <h2>Mais pedidos da semana</h2>
+          <p>Valores fictícios de demonstração. Filtre por categoria ou selecione um item para montar seu pedido.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filtrar itens do catálogo">
+          <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="padaria">Padaria</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="cafes">Cafés</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="kits">Kits &amp; Encomendas</button>
+        </div>
+
+        <div class="cards-grid" id="catalog-grid">
+          <article class="item-card" data-category="padaria">
+            <div class="card-top">
+              <span class="tag">Padaria</span>
+              <span class="price">R$ 16</span>
+            </div>
+            <h3>Croissant Folhado Artesanal (EXEMPLO)</h3>
+            <p>Massa leve com manteiga de verdade, assado em fornadas de manhã e à tarde.</p>
+            <div class="card-footer">
+              <span class="meta">Unidade</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-item="Croissant Folhado Artesanal (EXEMPLO)">Pedir item</button>
+            </div>
+          </article>
+
+          <article class="item-card" data-category="cafes">
+            <div class="card-top">
+              <span class="tag">Cafés</span>
+              <span class="price">R$ 14</span>
+            </div>
+            <h3>Cappuccino Cremoso da Casa (EXEMPLO)</h3>
+            <p>Espresso duplo, leite vaporizado e toque de cacau, quente ou gelado.</p>
+            <div class="card-footer">
+              <span class="meta">250 ml</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-item="Cappuccino Cremoso da Casa (EXEMPLO)">Pedir item</button>
+            </div>
+          </article>
+
+          <article class="item-card" data-category="kits">
+            <div class="card-top">
+              <span class="tag">Mais pedido</span>
+              <span class="price">R$ 89</span>
+            </div>
+            <h3>Kit Café da Manhã Completo (EXEMPLO)</h3>
+            <p>Caixa presenteável com pães artesanais, bolo caseiro, frios e suco natural.</p>
+            <div class="card-footer">
+              <span class="meta">Serve 2 pessoas</span>
+              <button class="btn btn-sm btn-primary" type="button" data-select-item="Kit Café da Manhã Completo (EXEMPLO)">Pedir item</button>
+            </div>
+          </article>
+
+          <article class="item-card" data-category="padaria">
+            <div class="card-top">
+              <span class="tag">Padaria</span>
+              <span class="price">R$ 24</span>
+            </div>
+            <h3>Pão de Fermentação Natural (EXEMPLO)</h3>
+            <p>Casca crocante e miolo macio, ideal para sanduíches e tábuas.</p>
+            <div class="card-footer">
+              <span class="meta">500 g</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-item="Pão de Fermentação Natural (EXEMPLO)">Pedir item</button>
+            </div>
+          </article>
+
+          <article class="item-card" data-category="kits">
+            <div class="card-top">
+              <span class="tag">Encomenda</span>
+              <span class="price">R$ 160</span>
+            </div>
+            <h3>Combo Coffee Break Corporativo (EXEMPLO)</h3>
+            <p>Seleção de salgados assados, doces e garrafa térmica para reuniões no escritório.</p>
+            <div class="card-footer">
+              <span class="meta">Para 10 pessoas</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-item="Combo Coffee Break Corporativo (EXEMPLO)">Pedir item</button>
+            </div>
+          </article>
+
+          <article class="item-card" data-category="cafes">
+            <div class="card-top">
+              <span class="tag">Cafés</span>
+              <span class="price">R$ 18</span>
+            </div>
+            <h3>Iced Latte Caramelo (EXEMPLO)</h3>
+            <p>Café especial extraído na hora com gelo e calda artesanal.</p>
+            <div class="card-footer">
+              <span class="meta">350 ml</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-item="Iced Latte Caramelo (EXEMPLO)">Pedir item</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="diferenciais" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Por que escolher (EXEMPLO)</span>
+          <h2>Destaques elogiados pelos clientes</h2>
+        </div>
+        <div class="highlights-grid">
+          <div class="highlight-card">
+            <strong>Fornada em 2 horários</strong>
+            <p>Itens saindo quentes às 07h30 e às 15h30 para garantir frescor no balcão ou entrega (EXEMPLO).</p>
+          </div>
+          <div class="highlight-card">
+            <strong>Retirada sem espera</strong>
+            <p>Peça pelo WhatsApp antes de sair de casa e retire direto no caixa expresso (EXEMPLO).</p>
+          </div>
+          <div class="highlight-card">
+            <strong>Encomendas sob medida</strong>
+            <p>Kits de café da manhã, aniversários e reuniões corporativas com entrega agendada (EXEMPLO).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="loja" class="section">
+      <div class="container split-grid">
+        <div class="media-panel">
+          <img src="assets/images/loja-local.svg" alt="Ilustração da loja física no Bairro Exemplo" width="560" height="360">
+        </div>
+        <div>
+          <span class="eyebrow">Loja &amp; Atendimento (EXEMPLO)</span>
+          <h2>Visite no Bairro Exemplo ou peça entrega</h2>
+          <p>Av. Exemplo, 250 — Bairro Exemplo, Fortaleza - CE. Atendimento no salão, retirada no balcão e delivery local.</p>
+          <ul class="info-list">
+            <li><strong>Segunda a Sábado:</strong> 07h às 19h (EXEMPLO)</li>
+            <li><strong>Domingo:</strong> 08h às 13h (EXEMPLO)</li>
+            <li><strong>WhatsApp de Pedidos:</strong> (85) 90000-0000 (EXEMPLO)</li>
+          </ul>
+          <div class="inline-actions">
+            <a class="btn btn-outline" href="https://maps.google.com/?q=Fortaleza+CE" target="_blank" rel="noopener noreferrer">Ver Rota no Maps</a>
+            <button class="btn btn-primary" type="button" data-open-modal="Encomenda Personalizada (EXEMPLO)">Falar com Atendente</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="avaliacoes" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Avaliações (EXEMPLO)</span>
+          <h2>Experiência real de quem já pediu</h2>
+        </div>
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Os croissants sempre chegam quentinhos e o pedido pelo WhatsApp é super prático." (EXEMPLO)</p>
+            <footer>— Cliente Exemplo 1 • Bairro Exemplo</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Encomendamos o coffee break para o escritório e foi tudo pontual e bem embalado." (EXEMPLO)</p>
+            <footer>— Cliente Exemplo 2 • Fortaleza</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Ambiente muito agradável para trabalhar tomando um café à tarde." (EXEMPLO)</p>
+            <footer>— Cliente Exemplo 3 • Bairro Exemplo</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="pedido" class="section">
+      <div class="container">
+        <div class="builder-card">
+          <div class="builder-copy">
+            <span class="eyebrow">Montador de Pedido (EXEMPLO)</span>
+            <h2>Monte seu pedido ou encomenda pelo WhatsApp</h2>
+            <p>Selecione o item principal, a forma de recebimento e o pagamento para gerar a mensagem pronta.</p>
+
+            <div class="field-group">
+              <label for="client-name">Seu nome (opcional)</label>
+              <input id="client-name" type="text" placeholder="Ex.: Maria Clara" autocomplete="name">
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">1. O que você deseja pedir?</span>
+              <div class="chips-row" data-chip-group="item">
+                <button type="button" class="chip is-selected" data-value="Kit Café da Manhã Completo (EXEMPLO)">Kit Café da Manhã</button>
+                <button type="button" class="chip" data-value="Croissant Folhado + Cappuccino (EXEMPLO)">Croissant + Café</button>
+                <button type="button" class="chip" data-value="Pão de Fermentação Natural (EXEMPLO)">Pão Artesanal</button>
+                <button type="button" class="chip" data-value="Combo Coffee Break Corporativo (EXEMPLO)">Coffee Break</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. Entrega ou retirada</span>
+              <div class="chips-row" data-chip-group="entrega">
+                <button type="button" class="chip is-selected" data-value="Retirar no balcão">Retirar no balcão</button>
+                <button type="button" class="chip" data-value="Delivery no bairro">Delivery</button>
+                <button type="button" class="chip" data-value="Agendar para outra data">Agendar data</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">3. Pagamento preferido</span>
+              <div class="chips-row" data-chip-group="pagamento">
+                <button type="button" class="chip is-selected" data-value="Pix">Pix</button>
+                <button type="button" class="chip" data-value="Cartão na entrega/balcão">Cartão</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="builder-preview">
+            <span class="preview-label">Prévia da mensagem no WhatsApp:</span>
+            <p id="wa-preview" class="wa-bubble"></p>
+            <a id="wa-direct-link" class="btn btn-primary btn-lg btn-full" href="https://wa.me/5585900000000" target="_blank" rel="noopener noreferrer">
+              Enviar Pedido no WhatsApp (EXEMPLO)
+            </a>
+            <small class="preview-note">Número fictício 5585900000000 apenas para demonstração do molde.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <span class="eyebrow">Dúvidas Frequentes (EXEMPLO)</span>
+          <h2>Perguntas comuns sobre pedidos</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>Com quanto tempo de antecedência devo encomendar kits?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" hidden>
+              <p>Para kits individuais, pedimos pelo menos 3 horas de antecedência. Para eventos e coffee break, o ideal é reservar com 24 horas (EXEMPLO).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Vocês entregam em toda Fortaleza?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden>
+              <p>Sim, atendemos o Bairro Exemplo e bairros vizinhos com taxa calculada conforme a distância informada no WhatsApp (EXEMPLO).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>Posso montar um kit personalizado?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden>
+              <p>Claro! Basta enviar sua lista de preferências no botão de orçamento que montamos uma opção sob medida (EXEMPLO).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Café &amp; Padaria Exemplo (EXEMPLO)</strong>
+        <p>Av. Exemplo, 250 — Bairro Exemplo, Fortaleza - CE</p>
+        <p>WhatsApp: (85) 90000-0000</p>
+      </div>
+      <div>
+        <strong>Atalhos</strong>
+        <ul class="footer-links">
+          <li><a href="#catalogo">Cardápio</a></li>
+          <li><a href="#diferenciais">Destaques</a></li>
+          <li><a href="#loja">Loja &amp; Horários</a></li>
+          <li><a href="#pedido">Fazer Pedido</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Horários (EXEMPLO)</strong>
+        <p>Seg a Sáb: 07h às 19h</p>
+        <p>Dom: 08h às 13h</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>Molde genérico `pequeno-comercio` (dados fictícios de EXEMPLO) — Projeto ia-vende-site.</small>
+    </div>
+  </footer>
+
+  <div id="quick-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-title">Pedido Rápido (EXEMPLO)</h2>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Fechar janela" data-close-modal>&times;</button>
+      </div>
+      <form id="modal-form" class="modal-body">
+        <label for="modal-name">Seu nome</label>
+        <input id="modal-name" type="text" placeholder="Ex.: Ana Beatriz">
+
+        <label for="modal-item">Item / Encomenda</label>
+        <select id="modal-item">
+          <option value="Kit Café da Manhã (EXEMPLO)">Kit Café da Manhã (EXEMPLO)</option>
+          <option value="Croissant Folhado Artesanal (EXEMPLO)">Croissant Folhado Artesanal (EXEMPLO)</option>
+          <option value="Cappuccino Cremoso da Casa (EXEMPLO)">Cappuccino Cremoso da Casa (EXEMPLO)</option>
+          <option value="Combo Coffee Break Corporativo (EXEMPLO)">Combo Coffee Break Corporativo (EXEMPLO)</option>
+          <option value="Encomenda Personalizada (EXEMPLO)">Encomenda Personalizada (EXEMPLO)</option>
+        </select>
+
+        <label for="modal-entrega">Recebimento</label>
+        <select id="modal-entrega">
+          <option value="Retirar no balcão">Retirar no balcão</option>
+          <option value="Delivery no bairro">Delivery no bairro</option>
+          <option value="Agendar para outra data">Agendar para outra data</option>
+        </select>
+
+        <button class="btn btn-primary btn-full" type="submit">Enviar Pedido no WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

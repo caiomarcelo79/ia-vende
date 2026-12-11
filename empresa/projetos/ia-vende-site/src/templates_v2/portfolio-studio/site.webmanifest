@@ -1,0 +1,16 @@
+{
+  "name": "Estúdio Exemplo — Arquitetura e Direção Visual",
+  "short_name": "Estúdio Exemplo",
+  "description": "Molde v2 de demonstração (EXEMPLO) para estúdio de arquitetura e direção visual.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#fafaf9",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "empresa": {
+    "nome": "Empresa Autônoma Local",
+    "fundador": "Fundador",
+    "ceo": "Dono de tudo",
+    "criado_em": "2026-12-02",
+    "versao_schema": "1.7",
+    "workspace_compartilhado": "C:\\Users\\CAIO\\OpenBot\\Shared\\empresa",
+    "modo_delegacao": {
+      "padrao_ativo": "openbot_agentes_reais",
+      "padrao_perfil": "open-interpreter",
+      "status_open_interpreter": "INDISPONIVEL_LOCALMENTE",
+      "fallback_terminal": "subagentes_nativos",
+      "script_delegacao": "./empresa/scripts/delegar.ps1"
+    }
+  },
+  "setores": [
+    {
+      "id": "diretoria",
+      "nome": "Diretoria Executiva",
+      "openbot_section_id": "9fb6bb55-9052-4f8f-9cdd-dced372dada8",
+      "missao": "Orquestrar setores, planejar entregas, contratar especialistas, auditar resultados e reportar ao Fundador.",
+      "status": "ATIVO",
+      "agentes": [
+        "ceo"
+      ]
+    },
+    {
+      "id": "produto",
+      "nome": "Produto",
+      "openbot_section_id": "69be6e8b-e59f-4cef-bfc4-89a0e279b587",
+      "missao": "Definir escopo, especificações funcionais, priorização de backlog e critérios de aceite mensuráveis.",
+      "status": "ATIVO",
+      "agentes": [
+        "product_manager"
+      ]
+    },
+    {
+      "id": "desenvolvimento",
+      "nome": "Desenvolvimento",
+      "openbot_section_id": "ea144480-cd6c-4f30-be6c-66c119be13f4",
+      "missao": "Projetar arquitetura técnica, implementar código bruto de produção e escrever testes automatizados.",
+      "status": "ATIVO",
+      "agentes": [
+        "tech_lead",
+        "dev_fullstack",
+        "landing_pages"
+      ]
+    },
+    {
+      "id": "design",
+      "nome": "Design",
+      "openbot_section_id": "56936f5d-31f0-4790-bac2-df4f3884c110",
+      "missao": "Projetar fluxos de usuário, interfaces, identidade visual, tokens de design system e protótipos navegáveis.",
+      "status": "ATIVO",
+      "agentes": [
+        "ui_ux_designer"
+      ]
+    },
+    {
+      "id": "qualidade",
+      "nome": "Qualidade (QA)",
+      "openbot_section_id": "c8091a30-2b2a-4927-a6cb-eda3bf34e3b5",
+      "missao": "Auditar todas as entregas com testes reais antes de qualquer conclusão oficial.",
+      "status": "ATIVO",
+      "agentes": [
+        "qa_engineer"
+      ]
+    },
+    {
+      "id": "marketing",
+      "nome": "Marketing",
+      "openbot_section_id": "7a704d9c-fc8d-43e8-becb-45c29ac8de7e",
+      "missao": "Estruturar posicionamento, copy, planos de campanha e materiais de lançamento sem publicação sem aval do Fundador.",
+      "status": "ATIVO",
+      "agentes": [
+        "marketing"
+      ]
+    },
+    {
+      "id": "comercial",
+      "nome": "Comercial",
+      "openbot_section_id": "0b1cca52-ea84-4485-94e1-f1c3e2a9e359",
+      "missao": "Conduzir pesquisa de mercado comercial, prospecção ativa, cadências de abordagem e qualificação de leads em rascunho até aprovação do Fundador.",
+      "status": "ATIVO",
+      "agentes": [
+        "prospeccao_vendas"
+      ]
+    }
+  ],
+  "agentes": [
+    {
+      "id": "ceo",
+      "nome": "Dono de tudo",
+      "cargo": "CEO e Maestro",
+      "setor": "diretoria",
+      "tipo": "orquestrador",
+      "openbot_agent_id": "agent-53d1af67-da72-4d92-b706-9f07a5000476",
+      "prompt_path": null,
+      "modelo_ia": {
+        "provider": "antigravity",
+        "model": "gemini-pro-orchestrator-neon",
+        "reasoning_effort": "automatico",
+        "tier_custo": "orquestrador_neon"
+      },
+      "especialidades": [
+        "Planejamento estratégico",
+        "Estruturação de setores",
+        "Delegação e orquestração",
+        "Auditoria executiva e reporte ao Fundador"
+      ],
+      "status": "ATIVO"
+    },
+    {
+      "id": "product_manager",
+      "nome": "Product Manager",
+      "cargo": "Gerente de Produto",
+      "setor": "produto",
+      "tipo": "especialista",
+      "openbot_agent_id": "agent-c3baecca-babf-451f-9aa3-e0dd60041cac",
+      "prompt_path": "./empresa/agentes/product_manager.md",
+      "modelo_ia": {
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reasoning_effort": "medium",
+        "tier_custo": "planejamento_neon"
+      },
+      "especialidades": [
+        "PRD e especificação funcional",
+        "Histórias de usuário",
+        "Critérios de aceite mensuráveis",
+        "Priorização de backlog e métricas"
+      ],
+      "status": "ATIVO"
+    },
+    {
+      "id": "tech_lead",
+      "nome": "Tech Lead",
+      "cargo": "Líder Técnico e Arquiteto",
+      "setor": "desenvolvimento",
+      "tipo": "especialista",
+      "openbot_agent_id": "agent-915e3f9c-7bb7-4655-b28a-c795627f8143",
+      "prompt_path": "./empresa/agentes/tech_lead.md",
+      "modelo_ia": {
+        "provider": "antigravity",
+        "model": "gemini-4-neon",
+        "reasoning_effort": "medium",
+        "tier_custo": "planejamento_critico_neon"
+      },
+      "especialidades": [
+        "Arquitetura de sistemas",
+        "Escolha de stack e padrões",
+        "Contratos de API e dados",
+        "Quebra técnica e ADRs"
+      ],
+      "status": "ATIVO"
+    },
+    {
+      "id": "dev_fullstack",
+      "nome": "Dev Fullstack",
+      "cargo": "Desenvolvedor Fullstack (Código Bruto)",
+      "setor": "desenvolvimento",
+      "tipo": "especialista",
+      "openbot_agent_id": "agent-6349ab62-9dc5-41dc-a517-3ec5882579b5",
+      "prompt_path": "./empresa/agentes/dev_fullstack.md",
+      "modelo_ia": {
+        "provider": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "reasoning_effort": "low",
+        "tier_custo": "opencode_go_codigo_rapido"
+      },
+      "especialidades": [
+        "Backend e APIs",
+        "Frontend e interfaces",
+        "Scripts e automações",
+        "Testes unitários e de integração"
+      ],
+      "status": "ATIVO"
+    },
+    {
+      "id": "landing_pages",
+      "nome": "Fábrica de Landing Pages",
+      "cargo": "Especialista em Sites Sob Medida e Prévias por Nicho",
+      "setor": "desenvolvimento",
+      "tipo": "especialista",
+      "openbot_agent_id": "agent-a5b1b2b6-8914-42ec-86b0-35d1e40c0d49",
+      "prompt_path": "./empresa/agentes/landing_pages.md",
+      "modelo_ia": {
+        "provider": "opencode",
+        "model": "opencode-go/glm-5.4",
+        "reasoning_effort": "low",
+        "tier_custo": "opencode_go_frontend_conversao"
+      },
+      "especialidades": [
+        "Prévias web sob medida por nicho (HTML5/CSS3/JS)",
+        "Responsividade desktop e mobile (390x844)",
+        "Conversão direta para WhatsApp e agendamento",
+        "SEO local, JSON-LD e empacotamento .zip para VPS"
+      ],
+      "status": "ATIVO"
+    },
+    {
+      "id": "ui_ux_designer",
+      "nome": "UI/UX Designer",
+      "cargo": "Designer de Produto e Interface",
+      "setor": "design",
+      "tipo": "especialista",
+      "openbot_agent_id": "agent-421fb97b-1164-4603-bb2a-c8b867d6a441",
+      "prompt_path": "./empresa/agentes/ui_ux_designer.md",
+      "modelo_ia": {
+        "provider": "opencode",
+        "model": "opencode-go/gemini-4-argon",
+        "reasoning_effort": "low",
+        "tier_custo": "opencode_go_visual_leve"
+      },
+      "especialidades": [
+        "Fluxos de usuário e wireframes",
+        "Design system e tokens visuais",
+        "Identidade visual e marca",
+        "Protótipos navegáveis"
+      ],
+      "status": "ATIVO"
+    },
+    {
+      "id": "qa_engineer",
+      "nome": "QA Engineer",
+      "cargo": "Engenheiro de Qualidade e Auditoria",
+      "setor": "qualidade",
+      "tipo": "auditor",
+      "openbot_agent_id": "agent-1523e8e0-6236-4900-b834-82af4bf6a9c1",
+      "prompt_path": "./empresa/agentes/qa_engineer.md",
+      "modelo_ia": {
+        "provider": "opencode",
+        "model": "opencode-go/claude-haiku-5-5",
+        "reasoning_effort": "medium",
+        "tier_custo": "opencode_go_auditoria_precisa"
+      },
+      "especialidades": [
+        "Auditoria de critérios de aceite",
+        "Execução real de testes e validações",
+        "Verificação de sintaxe, contratos e segurança básica",
+        "Poder de veto e homologação final"
+      ],
+      "status": "ATIVO"
+    },
+    {
+      "id": "marketing",
+      "nome": "Marketing & Growth",
+      "cargo": "Especialista em Marketing",
+      "setor": "marketing",
+      "tipo": "especialista",
+      "openbot_agent_id": "agent-3850a142-640c-4168-b350-ce8a23895fc1",
+      "prompt_path": "./empresa/agentes/marketing.md",
+      "modelo_ia": {
+        "provider": "opencode",
+        "model": "opencode-go/claude-haiku-5-5",
+        "reasoning_effort": "low",
+        "tier_custo": "opencode_go_copy_eficiente"
+      },
+      "especialidades": [
+        "Posicionamento e ICP",
+        "Proposta de valor e copywriting",
+        "Planos de campanha e funil",
+        "Materiais de lançamento"
+      ],
+      "status": "ATIVO"
+    },
+    {
+      "id": "prospeccao_vendas",
+      "nome": "SDR & Prospecção",
+      "cargo": "Especialista em Abordagem e Prospecção de Clientes",
+      "setor": "comercial",
+      "tipo": "especialista",
+      "openbot_agent_id": "agent-8d397b1f-0729-40d2-95b8-2fda8b95b3dd",
+      "prompt_path": "./empresa/agentes/prospeccao_vendas.md",
+      "modelo_ia": {
+        "provider": "opencode",
+        "model": "opencode-go/deepseek-v4.1-flash",
+        "reasoning_effort": "low",
+        "tier_custo": "opencode_go_operacional_rapido"
+      },
+      "especialidades": [
+        "Prospecção ativa e pesquisa de contas-alvo",
+        "Cadências multicanal e abordagem personalizada",
+        "Qualificação de leads (BANT/SPIN)",
+        "Playbook de objeções e handoff comercial"
+      ],
+      "status": "ATIVO"
+    }
+  ]
+}

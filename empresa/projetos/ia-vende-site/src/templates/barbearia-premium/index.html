@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Exemplo — Barbearia Premium em Fortaleza (EXEMPLO)</title>
+  <meta name="description" content="Página modelo (EXEMPLO) para barbearia premium em Fortaleza - CE. Corte, barboterapia, clube de assinatura e agendamento direto.">
+  <meta property="og:title" content="Barbearia Exemplo — Barbearia Premium (EXEMPLO)">
+  <meta property="og:description" content="Corte preciso, barboterapia e clube mensal com agendamento rápido pelo WhatsApp. Modelo de demonstração.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://exemplo.com.br/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Barbershop",
+    "name": "Barbearia Exemplo",
+    "description": "Barbearia premium modelo (EXEMPLO) em Fortaleza - CE.",
+    "url": "https://exemplo.com.br/",
+    "telephone": "+5585900000000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Exemplo, 100",
+      "addressLocality": "Fortaleza",
+      "addressRegion": "CE",
+      "addressCountry": "BR"
+    },
+    "openingHours": [
+      "Mo-Fr 09:00-20:00",
+      "Sa 08:00-18:00"
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "320"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span class="badge-exemplo">EXEMPLO</span>
+        <span>Bairro Exemplo, Fortaleza - CE</span>
+        <span class="status-pill" id="live-status" aria-live="polite">Verificando horário...</span>
+      </div>
+      <a class="topbar-link" href="#agendamento">Agendar sem fila &rarr;</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#conteudo-principal" aria-label="Barbearia Exemplo - Início">
+        <span class="brand-mark" aria-hidden="true">BE</span>
+        <span class="brand-text">
+          <strong>Barbearia Exemplo</strong>
+          <small>Fortaleza • CE</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#clube">Clube</a>
+        <a href="#unidades">Unidade</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary" type="button" data-open-modal="Corte + Barba (EXEMPLO)">Agendar Agora</button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <nav class="drawer-panel" aria-label="Menu móvel">
+      <div class="drawer-head">
+        <strong>Barbearia Exemplo</strong>
+        <button type="button" class="drawer-close" aria-label="Fechar menu" data-close-drawer>&times;</button>
+      </div>
+      <a href="#servicos" data-close-drawer>Serviços &amp; Preços</a>
+      <a href="#clube" data-close-drawer>Clube de Assinatura</a>
+      <a href="#unidades" data-close-drawer>Unidade &amp; Horários</a>
+      <a href="#avaliacoes" data-close-drawer>Avaliações</a>
+      <a href="#agendamento" data-close-drawer>Agendar pelo WhatsApp</a>
+      <a href="#faq" data-close-drawer>Dúvidas Frequentes</a>
+      <button class="btn btn-primary btn-full" type="button" data-open-modal="Corte Executivo (EXEMPLO)" data-close-drawer>Agendar Horário</button>
+    </nav>
+  </div>
+
+  <main id="conteudo-principal">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="social-proof-pill">
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span><strong>4,9</strong> no Google • 320 avaliações (EXEMPLO)</span>
+          </div>
+          <h1>Corte preciso, barboterapia e atendimento pontual no <span>Bairro Exemplo</span>.</h1>
+          <p class="hero-lead">Ambiente climatizado, profissionais experientes e agendamento em menos de 30 segundos direto pelo WhatsApp ou aplicativo, sem espera.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary btn-lg" type="button" data-open-modal="Corte + Barba (EXEMPLO)">Agendar pelo WhatsApp</button>
+            <a class="btn btn-outline btn-lg" href="#servicos">Ver Tabela de Serviços</a>
+          </div>
+          <ul class="hero-metrics">
+            <li><strong>09h às 20h</strong><span>Seg a Sex (EXEMPLO)</span></li>
+            <li><strong>08h às 18h</strong><span>Sábados (EXEMPLO)</span></li>
+            <li><strong>Clube VIP</strong><span>Cortes ilimitados</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-card">
+            <img src="assets/images/hero-barbearia.svg" alt="Ilustração do salão principal da Barbearia Exemplo" width="640" height="480">
+            <div class="visual-caption">
+              <strong>Atendimento sob horário marcado</strong>
+              <span>Estacionamento fácil • Café e resenha inclusos (EXEMPLO)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Catálogo de Serviços (EXEMPLO)</span>
+          <h2>Escolha o serviço e garanta seu horário</h2>
+          <p>Valores fictícios de demonstração. Clique em qualquer serviço para já abrir a prévia de agendamento.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filtrar serviços">
+          <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="corte">Cortes</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="barba">Barba</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="combos">Combos</button>
+        </div>
+
+        <div class="cards-grid" id="services-grid">
+          <article class="service-card" data-category="corte">
+            <div class="card-top">
+              <span class="tag">Corte</span>
+              <span class="price">R$ 55</span>
+            </div>
+            <h3>Corte Masculino (EXEMPLO)</h3>
+            <p>Tesoura e máquina com acabamento na navalha, lavagem e finalização com pomada.</p>
+            <div class="card-footer">
+              <span class="duration">40 min</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-service="Corte Masculino (EXEMPLO)">Selecionar</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="barba">
+            <div class="card-top">
+              <span class="tag">Barba</span>
+              <span class="price">R$ 45</span>
+            </div>
+            <h3>Barboterapia Tradicional (EXEMPLO)</h3>
+            <p>Toalha quente, espuma hidratante, alinhamento preciso e pós-barba calmante.</p>
+            <div class="card-footer">
+              <span class="duration">35 min</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-service="Barboterapia Tradicional (EXEMPLO)">Selecionar</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="combos">
+            <div class="card-top">
+              <span class="tag">Mais pedido</span>
+              <span class="price">R$ 90</span>
+            </div>
+            <h3>Combo Corte + Barba (EXEMPLO)</h3>
+            <p>Visual completo com lavagem, toalha quente, sobrancelha na navalha e finalização.</p>
+            <div class="card-footer">
+              <span class="duration">60 min</span>
+              <button class="btn btn-sm btn-primary" type="button" data-select-service="Combo Corte + Barba (EXEMPLO)">Selecionar</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="corte">
+            <div class="card-top">
+              <span class="tag">Corte</span>
+              <span class="price">R$ 45</span>
+            </div>
+            <h3>Corte Infantil / Degradê (EXEMPLO)</h3>
+            <p>Atendimento paciente e acabamento limpo para todas as idades e estilos.</p>
+            <div class="card-footer">
+              <span class="duration">35 min</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-service="Corte Infantil / Degradê (EXEMPLO)">Selecionar</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="combos">
+            <div class="card-top">
+              <span class="tag">Combo</span>
+              <span class="price">R$ 120</span>
+            </div>
+            <h3>Ritual Executivo Completo (EXEMPLO)</h3>
+            <p>Corte, barboterapia, limpeza facial express e bebida cortesia da casa.</p>
+            <div class="card-footer">
+              <span class="duration">75 min</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-service="Ritual Executivo Completo (EXEMPLO)">Selecionar</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="barba">
+            <div class="card-top">
+              <span class="tag">Barba</span>
+              <span class="price">R$ 30</span>
+            </div>
+            <h3>Acabamento &amp; Pezinho (EXEMPLO)</h3>
+            <p>Manutenção rápida de contornos do cabelo e barba entre um corte e outro.</p>
+            <div class="card-footer">
+              <span class="duration">20 min</span>
+              <button class="btn btn-sm btn-outline" type="button" data-select-service="Acabamento & Pezinho (EXEMPLO)">Selecionar</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="clube" class="section section-alt">
+      <div class="container split-grid">
+        <div>
+          <span class="eyebrow">Assinatura Mensal (EXEMPLO)</span>
+          <h2>Clube da Barbearia: corte sempre alinhado</h2>
+          <p>Para quem não gosta de deixar o visual passar do ponto. Valores fictícios apenas para demonstração do bloco de planos.</p>
+          <div class="plans-stack">
+            <div class="plan-box">
+              <div>
+                <strong>Plano Corte Livre (EXEMPLO)</strong>
+                <p>Cortes ilimitados de segunda a sexta + prioridade na agenda.</p>
+              </div>
+              <span class="plan-price">R$ 119/mês</span>
+            </div>
+            <div class="plan-box is-featured">
+              <div>
+                <strong>Plano Corte + Barba VIP (EXEMPLO)</strong>
+                <p>Cortes e barbas ilimitados a semana toda + 10% em produtos.</p>
+              </div>
+              <span class="plan-price">R$ 189/mês</span>
+            </div>
+          </div>
+        </div>
+        <div class="media-panel">
+          <img src="assets/images/corte-barba.svg" alt="Ilustração de ferramentas de corte e barba (EXEMPLO)" width="480" height="320">
+        </div>
+      </div>
+    </section>
+
+    <section id="unidades" class="section">
+      <div class="container split-grid">
+        <div class="media-panel">
+          <img src="assets/images/unidade-barbearia.svg" alt="Ilustração da fachada da unidade Bairro Exemplo" width="560" height="360">
+        </div>
+        <div>
+          <span class="eyebrow">Localização &amp; Horários (EXEMPLO)</span>
+          <h2>Unidade Bairro Exemplo</h2>
+          <p>Rua Exemplo, 100 — Bairro Exemplo, Fortaleza - CE. Fácil acesso e estacionamento para clientes.</p>
+          <ul class="info-list">
+            <li><strong>Segunda a Sexta:</strong> 09h às 20h (EXEMPLO)</li>
+            <li><strong>Sábado:</strong> 08h às 18h (EXEMPLO)</li>
+            <li><strong>Domingo:</strong> Fechado (EXEMPLO)</li>
+            <li><strong>Telefone / WhatsApp:</strong> (85) 90000-0000 (EXEMPLO)</li>
+          </ul>
+          <div class="inline-actions">
+            <a class="btn btn-outline" href="https://maps.google.com/?q=Fortaleza+CE" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+            <a class="btn btn-primary" href="https://exemplo.com.br/agendar" target="_blank" rel="noopener noreferrer">Agendar no App (EXEMPLO)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="avaliacoes" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Prova Social (EXEMPLO)</span>
+          <h2>O que os clientes dizem no Google</h2>
+        </div>
+        <div class="reviews-grid">
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Atendimento pontual, ambiente limpo e o barbeiro acertou o degradê de primeira. Virou meu lugar fixo." (EXEMPLO)</p>
+            <footer>— Cliente Exemplo 1 • Bairro Exemplo</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Barboterapia com toalha quente excelente e agendamento rápido pelo WhatsApp sem precisar esperar." (EXEMPLO)</p>
+            <footer>— Cliente Exemplo 2 • Fortaleza</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars" aria-label="5 de 5 estrelas">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Clube mensal vale muito a pena para manter o corte alinhado toda semana antes das reuniões." (EXEMPLO)</p>
+            <footer>— Cliente Exemplo 3 • Bairro Exemplo</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="agendamento" class="section">
+      <div class="container">
+        <div class="builder-card">
+          <div class="builder-copy">
+            <span class="eyebrow">Agendamento Rápido (EXEMPLO)</span>
+            <h2>Monte sua mensagem e envie em 1 clique</h2>
+            <p>Escolha serviço, turno e unidade. A mensagem já vai preenchida para o WhatsApp da barbearia.</p>
+
+            <div class="field-group">
+              <label for="client-name">Seu nome (opcional)</label>
+              <input id="client-name" type="text" placeholder="Ex.: João Silva" autocomplete="name">
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">1. Serviço desejado</span>
+              <div class="chips-row" data-chip-group="servico">
+                <button type="button" class="chip is-selected" data-value="Combo Corte + Barba (EXEMPLO)">Corte + Barba</button>
+                <button type="button" class="chip" data-value="Corte Masculino (EXEMPLO)">Só Corte</button>
+                <button type="button" class="chip" data-value="Barboterapia Tradicional (EXEMPLO)">Barboterapia</button>
+                <button type="button" class="chip" data-value="Clube Mensal VIP (EXEMPLO)">Clube Mensal</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. Melhor turno</span>
+              <div class="chips-row" data-chip-group="turno">
+                <button type="button" class="chip is-selected" data-value="Manhã (09h–12h)">Manhã</button>
+                <button type="button" class="chip" data-value="Tarde (13h–17h)">Tarde</button>
+                <button type="button" class="chip" data-value="Fim de tarde / Noite (17h–20h)">Noite</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">3. Unidade</span>
+              <div class="chips-row" data-chip-group="unidade">
+                <button type="button" class="chip is-selected" data-value="Unidade Bairro Exemplo">Bairro Exemplo</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="builder-preview">
+            <span class="preview-label">Prévia da mensagem no WhatsApp:</span>
+            <p id="wa-preview" class="wa-bubble"></p>
+            <a id="wa-direct-link" class="btn btn-primary btn-lg btn-full" href="https://wa.me/5585900000000" target="_blank" rel="noopener noreferrer">
+              Enviar no WhatsApp (EXEMPLO)
+            </a>
+            <small class="preview-note">Número fictício 5585900000000 apenas para demonstração do molde.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-alt">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <span class="eyebrow">Dúvidas Frequentes (EXEMPLO)</span>
+          <h2>Perguntas comuns antes de agendar</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>Precisa agendar antes ou atendem por ordem de chegada?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" hidden>
+              <p>Trabalhamos prioritariamente com horário marcado para você não perder tempo esperando. Encaixes por ordem de chegada dependem da disponibilidade do dia (EXEMPLO).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>Quais formas de pagamento são aceitas?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden>
+              <p>Aceitamos Pix, cartões de débito, crédito e assinatura recorrente no Clube Mensal (EXEMPLO).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>O Clube Mensal tem fidelidade?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden>
+              <p>Não. O cancelamento pode ser solicitado a qualquer momento antes da renovação mensal (EXEMPLO).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Barbearia Exemplo (EXEMPLO)</strong>
+        <p>Rua Exemplo, 100 — Bairro Exemplo, Fortaleza - CE</p>
+        <p>WhatsApp: (85) 90000-0000</p>
+      </div>
+      <div>
+        <strong>Navegação</strong>
+        <ul class="footer-links">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#clube">Clube</a></li>
+          <li><a href="#unidades">Unidade</a></li>
+          <li><a href="#agendamento">Agendar</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Horários (EXEMPLO)</strong>
+        <p>Seg a Sex: 09h às 20h</p>
+        <p>Sáb: 08h às 18h</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>Molde genérico `barbearia-premium` (dados fictícios de EXEMPLO) — Projeto ia-vende-site.</small>
+    </div>
+  </footer>
+
+  <div id="quick-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="modal-title">Agendamento Rápido (EXEMPLO)</h2>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Fechar janela" data-close-modal>&times;</button>
+      </div>
+      <form id="modal-form" class="modal-body">
+        <label for="modal-name">Seu nome</label>
+        <input id="modal-name" type="text" placeholder="Ex.: Carlos Eduardo">
+
+        <label for="modal-service">Serviço</label>
+        <select id="modal-service">
+          <option value="Combo Corte + Barba (EXEMPLO)">Combo Corte + Barba (EXEMPLO)</option>
+          <option value="Corte Masculino (EXEMPLO)">Corte Masculino (EXEMPLO)</option>
+          <option value="Barboterapia Tradicional (EXEMPLO)">Barboterapia Tradicional (EXEMPLO)</option>
+          <option value="Ritual Executivo Completo (EXEMPLO)">Ritual Executivo Completo (EXEMPLO)</option>
+          <option value="Clube Mensal VIP (EXEMPLO)">Clube Mensal VIP (EXEMPLO)</option>
+        </select>
+
+        <label for="modal-turno">Turno preferido</label>
+        <select id="modal-turno">
+          <option value="Manhã (09h–12h)">Manhã (09h–12h)</option>
+          <option value="Tarde (13h–17h)">Tarde (13h–17h)</option>
+          <option value="Fim de tarde / Noite (17h–20h)">Fim de tarde / Noite (17h–20h)</option>
+        </select>
+
+        <button class="btn btn-primary btn-full" type="submit">Abrir WhatsApp com Dados Preenchidos</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

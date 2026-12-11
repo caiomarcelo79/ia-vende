@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustração de consultório e estrutura de alto padrão (EXEMPLO)">
+  <rect width="640" height="480" rx="24" fill="#e9eff2"/>
+  <rect x="28" y="28" width="584" height="424" rx="18" fill="#ffffff" stroke="#cdd9df" stroke-width="2"/>
+  <rect x="64" y="64" width="236" height="352" rx="14" fill="#0f5c6e"/>
+  <circle cx="182" cy="184" r="54" fill="none" stroke="#d4b475" stroke-width="3"/>
+  <path d="M182 152v64M150 184h64" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <text x="182" y="288" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="16" font-weight="700">PROTOCOLO TÉCNICO</text>
+  <text x="182" y="314" text-anchor="middle" fill="#cce1e6" font-family="system-ui, sans-serif" font-size="13">EXEMPLO VISUAL</text>
+  <rect x="332" y="84" width="244" height="84" rx="12" fill="#f3f7f9" stroke="#d7e2e7" stroke-width="2"/>
+  <rect x="332" y="196" width="244" height="84" rx="12" fill="#f3f7f9" stroke="#d7e2e7" stroke-width="2"/>
+  <rect x="332" y="308" width="244" height="84" rx="12" fill="#f3f7f9" stroke="#d7e2e7" stroke-width="2"/>
+  <circle cx="372" cy="126" r="14" fill="#0f5c6e"/>
+  <circle cx="372" cy="238" r="14" fill="#b89352"/>
+  <circle cx="372" cy="350" r="14" fill="#0f5c6e"/>
+  <rect x="404" y="114" width="140" height="10" rx="5" fill="#14222c" opacity="0.75"/>
+  <rect x="404" y="132" width="100" height="8" rx="4" fill="#637682" opacity="0.5"/>
+  <rect x="404" y="226" width="140" height="10" rx="5" fill="#14222c" opacity="0.75"/>
+  <rect x="404" y="244" width="110" height="8" rx="4" fill="#637682" opacity="0.5"/>
+  <rect x="404" y="338" width="140" height="10" rx="5" fill="#14222c" opacity="0.75"/>
+  <rect x="404" y="356" width="90" height="8" rx="4" fill="#637682" opacity="0.5"/>
+</svg>

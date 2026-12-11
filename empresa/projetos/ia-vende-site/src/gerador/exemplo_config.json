@@ -1,0 +1,18 @@
+{
+  "nome": "Barbearia Modelo Central",
+  "bairro": "Centro",
+  "cidade": "Fortaleza",
+  "uf": "CE",
+  "endereco": "Rua das Acácias, 321",
+  "endereco_completo": "Rua das Acácias, 321 — Centro, Fortaleza - CE",
+  "whatsapp_e164": "5585999990000",
+  "telefone_formatado": "(85) 99999-0000",
+  "site_url": "https://barbeariamodelocentral.com.br",
+  "nota_google": "4.9",
+  "qtd_avaliacoes": "350",
+  "horario_semana": "09h às 20h",
+  "horario_sabado": "08h às 18h",
+  "link_agendamento_externo": "https://barbeariamodelocentral.com.br/agendar",
+  "descricao": "Barbearia Modelo Central no Centro de Fortaleza - CE. Corte, barba e agendamento direto pelo WhatsApp.",
+  "brand_mark": "BM"
+}

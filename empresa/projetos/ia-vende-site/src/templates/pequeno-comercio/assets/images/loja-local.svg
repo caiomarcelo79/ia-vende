@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" role="img" aria-label="Ilustração de loja física e retirada rápida (EXEMPLO)">
+  <rect width="560" height="360" rx="20" fill="#efe3d4"/>
+  <rect x="40" y="44" width="480" height="272" rx="16" fill="#fffaf3" stroke="#d8c6b2" stroke-width="2"/>
+  <path d="M40 100h480" stroke="#c2593f" stroke-width="6"/>
+  <rect x="76" y="132" width="180" height="144" rx="12" fill="#f7efe5" stroke="#d8c6b2" stroke-width="2"/>
+  <rect x="284" y="132" width="200" height="144" rx="12" fill="#4d6b53" opacity="0.14" stroke="#4d6b53" stroke-width="2"/>
+  <text x="280" y="82" text-anchor="middle" fill="#2c1e16" font-family="system-ui, sans-serif" font-size="17" font-weight="700">LOJA BAIRRO EXEMPLO • BALCÃO &amp; DELIVERY</text>
+  <text x="166" y="210" text-anchor="middle" fill="#6b584c" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Retirada Rápida</text>
+  <text x="384" y="210" text-anchor="middle" fill="#35513b" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Encomendas WhatsApp</text>
+</svg>

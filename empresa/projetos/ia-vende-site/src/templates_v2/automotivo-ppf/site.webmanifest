@@ -1,0 +1,16 @@
+{
+  "name": "Estética Automotiva Exemplo — Estúdio Técnico",
+  "short_name": "Automotiva Exemplo",
+  "description": "Molde v2 de demonstração (EXEMPLO) para estúdio de estética automotiva em Fortaleza - CE.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0c10",
+  "theme_color": "#0b0c10",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

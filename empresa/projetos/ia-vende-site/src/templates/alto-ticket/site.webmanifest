@@ -1,0 +1,16 @@
+{
+  "name": "Clínica & Estética Exemplo — Alto Ticket",
+  "short_name": "Clínica Exemplo",
+  "description": "Template de demonstração (EXEMPLO) para negócios de alto ticket em Fortaleza - CE.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#0f5c6e",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

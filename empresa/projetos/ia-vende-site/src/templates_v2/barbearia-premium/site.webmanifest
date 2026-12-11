@@ -1,0 +1,16 @@
+{
+  "name": "Barbearia Exemplo — Barbearia Premium",
+  "short_name": "Barbearia Exemplo",
+  "description": "Molde v2 de demonstração (EXEMPLO) para barbearia premium em Fortaleza - CE.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

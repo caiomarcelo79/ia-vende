@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" role="img" aria-label="Ilustração da fachada e recepção da barbearia (EXEMPLO)">
+  <rect width="560" height="360" rx="20" fill="#17181d"/>
+  <rect x="32" y="40" width="496" height="280" rx="14" fill="#21232b" stroke="#363945" stroke-width="2"/>
+  <rect x="64" y="88" width="200" height="168" rx="10" fill="#14151a" stroke="#c89d54" stroke-width="2"/>
+  <rect x="296" y="88" width="200" height="168" rx="10" fill="#14151a" stroke="#c89d54" stroke-width="2"/>
+  <rect x="252" y="132" width="16" height="80" rx="8" fill="#c89d54"/>
+  <path d="M252 152L268 144M252 172L268 164M252 192L268 184" stroke="#14151a" stroke-width="3"/>
+  <text x="280" y="294" text-anchor="middle" fill="#e8e4dc" font-family="system-ui, sans-serif" font-size="16" font-weight="600">UNIDADE BAIRRO EXEMPLO • FORTALEZA</text>
+</svg>
